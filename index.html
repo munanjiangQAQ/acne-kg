@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>步骤3 · 祛痘成分匹配与推荐（增强版）</title>
+<link rel="stylesheet" href="s3_styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="step">步骤 3 / 匹配与推理层</span>
+    <h1>祛痘成分匹配与推荐</h1>
+  </div>
+  <p class="sub">输入皮肤档案 → 知识图谱匹配 → 生成「可用原料集合」与「禁忌原料集合」，并给出每条依据</p>
+  <div class="top-right">数据：148 节点 / 538 关系<br>规范成分 + 皮肤档案 + 网络/原料库证据（增强版）</div>
+</header>
+
+<main class="layout">
+  <aside class="panel profile-panel">
+    <div class="panel-head">
+      <h2>皮肤档案</h2>
+      <span class="hint">修改后自动更新</span>
+    </div>
+    <form id="profile-form">
+      <fieldset>
+        <legend>1. 肤质 <span class="legend-note">单选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="radio" name="skin" value="SKIN-01" checked><span>油性肌肤<small>控油+疏通</small></span></label>
+          <label class="opt"><input type="radio" name="skin" value="SKIN-02"><span>干性肌肤<small>已补全关系</small></span></label>
+          <label class="opt"><input type="radio" name="skin" value="SKIN-03"><span>混合性肌肤<small>分区护理</small></span></label>
+          <label class="opt"><input type="radio" name="skin" value="SKIN-04"><span>中性肌肤<small>已补全关系</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. 痤疮维度 <span class="legend-note">类型单选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="radio" name="acne" value="ACNE-01" checked><span>粉刺 / 闭口型<small>疏通毛孔 + 角质剥脱</small></span></label>
+          <label class="opt"><input type="radio" name="acne" value="ACNE-02"><span>炎性红肿型<small>抑菌 + 抗炎</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. 严重程度 <span class="legend-note">单选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="radio" name="severity" value="SEV-01" checked><span>轻度<small>少量粉刺/丘疹</small></span></label>
+          <label class="opt"><input type="radio" name="severity" value="SEV-02"><span>中度<small>皮损较多/炎症明显</small></span></label>
+          <label class="opt"><input type="radio" name="severity" value="SEV-03"><span>重度<small>结节/囊肿/大面积炎症</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. 敏感性 <span class="legend-note">单选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="radio" name="sensitivity" value="SENS-03" checked><span>正常<small>耐受良好</small></span></label>
+          <label class="opt"><input type="radio" name="sensitivity" value="SENS-02"><span>轻度敏感<small>偶发泛红/刺痛</small></span></label>
+          <label class="opt"><input type="radio" name="sensitivity" value="SENS-01"><span>高度敏感<small>易刺痛/泛红</small></span></label>
+          <label class="opt"><input type="radio" name="sensitivity" value="SENS-04"><span>屏障受损<small>干燥脱屑/易刺激</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. 身体与使用限制 <span class="legend-note">可多选；不选 = 无特殊限制</span></legend>
+        <div class="options">
+          <label class="opt"><input type="checkbox" name="pop" value="POP-01"><span>3岁以下儿童</span></label>
+          <label class="opt"><input type="checkbox" name="pop" value="POP-02"><span>孕期</span></label>
+          <label class="opt"><input type="checkbox" name="pop" value="POP-03"><span>哺乳期</span></label>
+          <label class="opt"><input type="checkbox" name="pop" value="POP-04"><span>过敏史 / 过敏体质</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. 正在使用或计划使用的剂型 <span class="legend-note">单选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="radio" name="form" value="FORM-01" checked><span>驻留类精华<small>精华液/精华露/精华乳</small></span></label>
+          <label class="opt"><input type="radio" name="form" value="FORM-02"><span>面膜<small>泥膜/贴片面膜</small></span></label>
+          <label class="opt"><input type="radio" name="form" value="FORM-03"><span>淋洗类洁面<small>清洗后冲净</small></span></label>
+          <label class="opt"><input type="radio" name="form" value="FORM-04"><span>驻留类凝胶/乳霜<small>凝胶/乳霜/乳液</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="goals">
+        <legend>7. 目标 <span class="legend-note">可多选</span></legend>
+        <div class="options">
+          <label class="opt"><input type="checkbox" name="goal" value="GOAL-01" checked><span>控油</span></label>
+          <label class="opt"><input type="checkbox" name="goal" value="GOAL-02" checked><span>去角质</span></label>
+          <label class="opt"><input type="checkbox" name="goal" value="GOAL-03"><span>抗炎</span></label>
+          <label class="opt"><input type="checkbox" name="goal" value="GOAL-04"><span>祛痘印</span></label>
+          <label class="opt"><input type="checkbox" name="goal" value="GOAL-05"><span>修护</span></label>
+        </div>
+        <div class="option-span">「祛痘印」已补充烟酰胺、壬二酸、扁桃酸等证据；每条依据仍可在推荐卡片中展开核对。</div>
+      </fieldset>
+
+      <fieldset class="current">
+        <legend>8. 当前在用的辅助成分 <span class="legend-note">可选；用于配伍提示</span></legend>
+        <div class="options">
+          <label class="opt small"><input type="checkbox" name="current" value="卡波姆"><span>卡波姆</span></label>
+          <label class="opt small"><input type="checkbox" name="current" value="EDTA二钠"><span>EDTA二钠</span></label>
+          <label class="opt small"><input type="checkbox" name="current" value="丙二醇"><span>丙二醇</span></label>
+          <label class="opt small"><input type="checkbox" name="current" value="甘油"><span>甘油</span></label>
+        </div>
+      </fieldset>
+
+      <div class="profile-detail" id="profile-detail"></div>
+      <div class="actions">
+        <button class="btn-primary" type="submit">重新匹配</button>
+        <button class="btn-ghost" type="button" id="reset-btn">重置</button>
+        <button class="btn-preset" type="button" data-preset="oily">示例：油性·粉刺·轻度</button>
+      </div>
+    </form>
+  </aside>
+
+  <section class="panel results-panel">
+    <div class="panel-head">
+      <h2>匹配结果</h2>
+      <span class="meta" id="result-meta"></span>
+    </div>
+    <div class="results-body-wrap">
+      <div class="results-body" id="summary"></div>
+      <div class="results-body" id="results-body"></div>
+    </div>
+  </section>
+</main>
+
+<footer>步骤 3 匹配与推理层 · 增强版知识图谱交互演示 · 仅供科研训练，不替代医生诊断</footer>
+<script src="s3_graph_data.js"></script>
+<script src="s3_app.js"></script>
+</body>
+</html>
