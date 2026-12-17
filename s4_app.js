@@ -149,7 +149,10 @@
     const all = rulesOf(ing.id).filter(r => r.type === 'Rule' && r.rule_type !== '组分明细');
     if (ing.id === 'ING-001') {
       const fc = formClassOf(formId);
-      const selected = all.find(r => String(r.conditions || '').indexOf(fc) >= 0) || all[0];
+      // RULE-001 同时覆盖驻留类与淋洗类肤用；淋洗类发用（RULE-002）仅在发用剂型使用。
+      const selected = fc === '淋洗类'
+        ? (all.find(r => String(r.conditions || '').indexOf('淋洗类肤用') >= 0) || all[0])
+        : (all.find(r => String(r.conditions || '').indexOf('驻留类') >= 0) || all[0]);
       return selected ? [selected] : [];
     }
     return all;

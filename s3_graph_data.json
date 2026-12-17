@@ -6,13 +6,13 @@
       "name": "水杨酸",
       "en_name": "Salicylic Acid",
       "alias": "",
-      "definition": "限用组分（驻留类≤2%、淋洗类≤3%）；可另作准用防腐剂（≤0.5%，与水杨酸限用量分开计）",
+      "definition": "限用组分（驻留类及淋洗类肤用≤2%、淋洗类发用≤3%）；可另作准用防腐剂（≤0.5%，与水杨酸限用量分开计）",
       "kind": "单体",
       "limit_value": "",
       "unit": "",
       "conditions": "",
       "rule_type": "",
-      "source": "《化妆品安全技术规范》表3 #8/#28；AAD Acne: Diagnosis and treatment"
+      "source": "《化妆品安全技术规范》表3 #8；表4 #42；AAD Acne: Diagnosis and treatment"
     },
     {
       "id": "ING-002",
@@ -367,28 +367,28 @@
     {
       "id": "RULE-001",
       "type": "Rule",
-      "name": "水杨酸·驻留类产品·限用组分·≤2%",
+      "name": "水杨酸·驻留类及淋洗类肤用产品·限用组分·≤2%",
       "en_name": "",
       "alias": "",
       "definition": "限量规则（限用组分）：水杨酸",
       "kind": "",
       "limit_value": "2",
       "unit": "%",
-      "conditions": "驻留类产品；不得用于3岁以下儿童（香波除外）；不得用于口腔及可能接触黏膜的产品",
+      "conditions": "驻留类产品、淋洗类肤用产品；不得用于3岁以下儿童（香波除外）",
       "rule_type": "限用组分",
       "source": "表3 #8"
     },
     {
       "id": "RULE-002",
       "type": "Rule",
-      "name": "水杨酸·淋洗类产品·限用组分·≤3%",
+      "name": "水杨酸·淋洗类发用产品·限用组分·≤3%",
       "en_name": "",
       "alias": "",
       "definition": "限量规则（限用组分）：水杨酸",
       "kind": "",
       "limit_value": "3",
       "unit": "%",
-      "conditions": "淋洗类产品",
+      "conditions": "淋洗类发用产品",
       "rule_type": "限用组分",
       "source": "表3 #8"
     },
@@ -1471,7 +1471,7 @@
       "source": "原料相容性"
     },
     {
-      "id": "COMPAT-06",
+      "id": "COMPAT-05",
       "type": "Compatibility",
       "name": "水杨酸×壬二酸·双酸规则",
       "en_name": "",
@@ -1912,13 +1912,28 @@
       "role": "保湿 / 修护"
     },
     {
-      "id": "COMPAT-07",
+      "id": "COMPAT-06",
       "type": "Compatibility",
       "name": "水杨酸×甘草酸二钾·舒缓规则",
       "en_name": "",
       "alias": "",
       "definition": "水杨酸去角质并可能造成刺激，甘草酸二钾有助抗炎舒缓；关系=协同;条件=同体系;处置=甘草酸二钾0.1-1%配合",
-      "kind": "规则",
+      "kind": "配伍规则",
+      "limit_value": "",
+      "unit": "",
+      "conditions": "",
+      "rule_type": "",
+      "source": "增强版：原料库/文献",
+      "role": "配伍规则"
+    },
+    {
+      "id": "COMPAT-07",
+      "type": "Compatibility",
+      "name": "烟酰胺×泛醇·修护协同",
+      "en_name": "",
+      "alias": "",
+      "definition": "烟酰胺调节皮脂/屏障，泛醇促进屏障修复，可降低刺激；关系=协同;条件=同体系;处置=泛醇0.5-5%",
+      "kind": "配伍规则",
       "limit_value": "",
       "unit": "",
       "conditions": "",
@@ -1929,26 +1944,11 @@
     {
       "id": "COMPAT-08",
       "type": "Compatibility",
-      "name": "烟酰胺×泛醇·修护协同",
-      "en_name": "",
-      "alias": "",
-      "definition": "烟酰胺调节皮脂/屏障，泛醇促进屏障修复，可降低刺激；关系=协同;条件=同体系;处置=泛醇0.5-5%",
-      "kind": "规则",
-      "limit_value": "",
-      "unit": "",
-      "conditions": "",
-      "rule_type": "",
-      "source": "增强版：原料库/文献",
-      "role": "配伍规则"
-    },
-    {
-      "id": "COMPAT-09",
-      "type": "Compatibility",
       "name": "烟酰胺×透明质酸钠·保湿协同",
       "en_name": "",
       "alias": "",
       "definition": "烟酰胺控油与透明质酸钠保湿结合，适合油性/混合性肌肤的保湿搭配；关系=协同;条件=同体系;处置=按配方比例使用",
-      "kind": "规则",
+      "kind": "配伍规则",
       "limit_value": "",
       "unit": "",
       "conditions": "",
@@ -2843,7 +2843,7 @@
     },
     {
       "id": "REL-103",
-      "from_id": "COMPAT-06",
+      "from_id": "COMPAT-05",
       "relation": "APPLIES_TO",
       "to_id": "ING-001",
       "props": "confidence=高;evidence=原料相容性",
@@ -3507,17 +3507,17 @@
     },
     {
       "id": "REL-1029",
-      "from_id": "ING-052",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-01",
-      "props": "confidence=中;evidence=皮肤科学/原料库",
-      "source": "增强版：皮肤档案匹配"
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-051",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
     },
     {
       "id": "REL-1030",
       "from_id": "ING-052",
       "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-03",
+      "to_id": "SKIN-01",
       "props": "confidence=中;evidence=皮肤科学/原料库",
       "source": "增强版：皮肤档案匹配"
     },
@@ -3525,12 +3525,20 @@
       "id": "REL-1031",
       "from_id": "ING-052",
       "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-04",
+      "to_id": "SKIN-03",
       "props": "confidence=中;evidence=皮肤科学/原料库",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1032",
+      "from_id": "ING-052",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-04",
+      "props": "confidence=中;evidence=皮肤科学/原料库",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1033",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -3538,7 +3546,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1033",
+      "id": "REL-1034",
       "from_id": "ING-052",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -3546,7 +3554,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1034",
+      "id": "REL-1035",
       "from_id": "ING-052",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -3554,7 +3562,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1035",
+      "id": "REL-1036",
       "from_id": "ING-052",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -3562,7 +3570,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1036",
+      "id": "REL-1037",
       "from_id": "ING-052",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -3570,7 +3578,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1037",
+      "id": "REL-1038",
       "from_id": "ING-052",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -3578,7 +3586,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1038",
+      "id": "REL-1039",
       "from_id": "ING-052",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -3586,18 +3594,10 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1039",
-      "from_id": "ING-052",
-      "relation": "CAUTION_FOR",
-      "to_id": "SENS-02",
-      "props": "confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
       "id": "REL-1040",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
-      "to_id": "SENS-01",
+      "to_id": "SENS-02",
       "props": "confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受",
       "source": "增强版：皮肤档案匹配"
     },
@@ -3605,23 +3605,23 @@
       "id": "REL-1041",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
-      "to_id": "SENS-04",
+      "to_id": "SENS-01",
       "props": "confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1042",
       "from_id": "ING-052",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-01",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
+      "relation": "CAUTION_FOR",
+      "to_id": "SENS-04",
+      "props": "confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受",
+      "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1043",
       "from_id": "ING-052",
       "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-02",
+      "to_id": "FORM-01",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
@@ -3629,7 +3629,7 @@
       "id": "REL-1044",
       "from_id": "ING-052",
       "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-03",
+      "to_id": "FORM-02",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
@@ -3637,23 +3637,23 @@
       "id": "REL-1045",
       "from_id": "ING-052",
       "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-04",
+      "to_id": "FORM-03",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
     {
       "id": "REL-1046",
       "from_id": "ING-052",
-      "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-01",
-      "props": "confidence=中;evidence=原料库/文献/机制",
-      "source": "增强版：目标匹配"
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-04",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
     },
     {
       "id": "REL-1047",
       "from_id": "ING-052",
       "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-02",
+      "to_id": "GOAL-01",
       "props": "confidence=中;evidence=原料库/文献/机制",
       "source": "增强版：目标匹配"
     },
@@ -3661,7 +3661,7 @@
       "id": "REL-1048",
       "from_id": "ING-052",
       "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-03",
+      "to_id": "GOAL-02",
       "props": "confidence=中;evidence=原料库/文献/机制",
       "source": "增强版：目标匹配"
     },
@@ -3669,23 +3669,23 @@
       "id": "REL-1049",
       "from_id": "ING-052",
       "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-04",
+      "to_id": "GOAL-03",
       "props": "confidence=中;evidence=原料库/文献/机制",
       "source": "增强版：目标匹配"
     },
     {
       "id": "REL-1050",
       "from_id": "ING-052",
-      "relation": "CAUTION_FOR",
-      "to_id": "POP-01",
-      "props": "confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士",
-      "source": "增强版：皮肤档案匹配"
+      "relation": "ACHIEVES_GOAL",
+      "to_id": "GOAL-04",
+      "props": "confidence=中;evidence=原料库/文献/机制",
+      "source": "增强版：目标匹配"
     },
     {
       "id": "REL-1051",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
-      "to_id": "POP-02",
+      "to_id": "POP-01",
       "props": "confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士",
       "source": "增强版：皮肤档案匹配"
     },
@@ -3693,7 +3693,7 @@
       "id": "REL-1052",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
-      "to_id": "POP-03",
+      "to_id": "POP-02",
       "props": "confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士",
       "source": "增强版：皮肤档案匹配"
     },
@@ -3701,23 +3701,23 @@
       "id": "REL-1053",
       "from_id": "ING-052",
       "relation": "CAUTION_FOR",
-      "to_id": "POP-04",
+      "to_id": "POP-03",
       "props": "confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1054",
       "from_id": "ING-052",
-      "relation": "EVIDENCED_BY",
-      "to_id": "REF-001",
-      "props": "evidence=文献/原料库/产品资料",
-      "source": "增强版：证据链"
+      "relation": "CAUTION_FOR",
+      "to_id": "POP-04",
+      "props": "confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士",
+      "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1055",
       "from_id": "ING-052",
       "relation": "EVIDENCED_BY",
-      "to_id": "REF-002",
+      "to_id": "REF-001",
       "props": "evidence=文献/原料库/产品资料",
       "source": "增强版：证据链"
     },
@@ -3725,7 +3725,7 @@
       "id": "REL-1056",
       "from_id": "ING-052",
       "relation": "EVIDENCED_BY",
-      "to_id": "REF-004",
+      "to_id": "REF-002",
       "props": "evidence=文献/原料库/产品资料",
       "source": "增强版：证据链"
     },
@@ -3733,12 +3733,20 @@
       "id": "REL-1057",
       "from_id": "ING-052",
       "relation": "EVIDENCED_BY",
-      "to_id": "REF-007",
+      "to_id": "REF-004",
       "props": "evidence=文献/原料库/产品资料",
       "source": "增强版：证据链"
     },
     {
       "id": "REL-1058",
+      "from_id": "ING-052",
+      "relation": "EVIDENCED_BY",
+      "to_id": "REF-007",
+      "props": "evidence=文献/原料库/产品资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1059",
       "from_id": "REF-001",
       "relation": "EVIDENCES",
       "to_id": "ING-052",
@@ -3746,7 +3754,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1059",
+      "id": "REL-1060",
       "from_id": "REF-002",
       "relation": "EVIDENCES",
       "to_id": "ING-052",
@@ -3754,7 +3762,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1060",
+      "id": "REL-1061",
       "from_id": "REF-004",
       "relation": "EVIDENCES",
       "to_id": "ING-052",
@@ -3762,7 +3770,15 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1061",
+      "id": "REL-1062",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-052",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1063",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -3770,7 +3786,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1062",
+      "id": "REL-1064",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -3778,7 +3794,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1063",
+      "id": "REL-1065",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -3786,7 +3802,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1064",
+      "id": "REL-1066",
       "from_id": "ING-053",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -3794,7 +3810,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1065",
+      "id": "REL-1067",
       "from_id": "ING-053",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -3802,7 +3818,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1066",
+      "id": "REL-1068",
       "from_id": "ING-053",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -3810,7 +3826,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1067",
+      "id": "REL-1069",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -3818,7 +3834,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1068",
+      "id": "REL-1070",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -3826,7 +3842,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1069",
+      "id": "REL-1071",
       "from_id": "ING-053",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -3834,7 +3850,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1070",
+      "id": "REL-1072",
       "from_id": "ING-053",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -3842,7 +3858,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1071",
+      "id": "REL-1073",
       "from_id": "ING-053",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -3850,7 +3866,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1072",
+      "id": "REL-1074",
       "from_id": "ING-053",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -3858,7 +3874,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1073",
+      "id": "REL-1075",
       "from_id": "ING-053",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SENS-04",
@@ -3866,7 +3882,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1074",
+      "id": "REL-1076",
       "from_id": "ING-053",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -3874,7 +3890,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1075",
+      "id": "REL-1077",
       "from_id": "ING-053",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -3882,7 +3898,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1076",
+      "id": "REL-1078",
       "from_id": "ING-053",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -3890,7 +3906,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1077",
+      "id": "REL-1079",
       "from_id": "ING-053",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -3898,26 +3914,10 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1078",
-      "from_id": "ING-053",
-      "relation": "CAUTION_FOR",
-      "to_id": "POP-01",
-      "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1079",
-      "from_id": "ING-053",
-      "relation": "CAUTION_FOR",
-      "to_id": "POP-02",
-      "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
       "id": "REL-1080",
       "from_id": "ING-053",
       "relation": "CAUTION_FOR",
-      "to_id": "POP-03",
+      "to_id": "POP-01",
       "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
       "source": "增强版：皮肤档案匹配"
     },
@@ -3925,12 +3925,28 @@
       "id": "REL-1081",
       "from_id": "ING-053",
       "relation": "CAUTION_FOR",
-      "to_id": "POP-04",
+      "to_id": "POP-02",
       "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1082",
+      "from_id": "ING-053",
+      "relation": "CAUTION_FOR",
+      "to_id": "POP-03",
+      "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1083",
+      "from_id": "ING-053",
+      "relation": "CAUTION_FOR",
+      "to_id": "POP-04",
+      "props": "confidence=中;note=特殊人群使用前咨询医生，先局部试用",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1084",
       "from_id": "ING-053",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -3938,7 +3954,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1083",
+      "id": "REL-1085",
       "from_id": "ING-053",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -3946,7 +3962,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1084",
+      "id": "REL-1086",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-053",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1087",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-053",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1088",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -3954,7 +3986,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1085",
+      "id": "REL-1089",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -3962,7 +3994,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1086",
+      "id": "REL-1090",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -3970,7 +4002,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1087",
+      "id": "REL-1091",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -3978,7 +4010,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1088",
+      "id": "REL-1092",
       "from_id": "ING-054",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -3986,7 +4018,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1089",
+      "id": "REL-1093",
       "from_id": "ING-054",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -3994,7 +4026,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1090",
+      "id": "REL-1094",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -4002,7 +4034,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1091",
+      "id": "REL-1095",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -4010,7 +4042,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1092",
+      "id": "REL-1096",
       "from_id": "ING-054",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -4018,7 +4050,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1093",
+      "id": "REL-1097",
       "from_id": "ING-054",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -4026,7 +4058,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1094",
+      "id": "REL-1098",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -4034,7 +4066,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1095",
+      "id": "REL-1099",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -4042,7 +4074,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1096",
+      "id": "REL-1100",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-04",
@@ -4050,7 +4082,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1097",
+      "id": "REL-1101",
       "from_id": "ING-054",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -4058,7 +4090,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1098",
+      "id": "REL-1102",
       "from_id": "ING-054",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -4066,7 +4098,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1099",
+      "id": "REL-1103",
       "from_id": "ING-054",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -4074,7 +4106,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1100",
+      "id": "REL-1104",
       "from_id": "ING-054",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -4082,7 +4114,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1101",
+      "id": "REL-1105",
       "from_id": "ING-054",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-01",
@@ -4090,7 +4122,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1102",
+      "id": "REL-1106",
       "from_id": "ING-054",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -4098,7 +4130,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1103",
+      "id": "REL-1107",
       "from_id": "ING-054",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-05",
@@ -4106,7 +4138,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1104",
+      "id": "REL-1108",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "POP-01",
@@ -4114,7 +4146,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1105",
+      "id": "REL-1109",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -4122,7 +4154,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1106",
+      "id": "REL-1110",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -4130,7 +4162,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1107",
+      "id": "REL-1111",
       "from_id": "ING-054",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -4138,7 +4170,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1108",
+      "id": "REL-1112",
       "from_id": "ING-054",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -4146,7 +4178,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1109",
+      "id": "REL-1113",
       "from_id": "ING-054",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -4154,7 +4186,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1110",
+      "id": "REL-1114",
       "from_id": "ING-054",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-010",
@@ -4162,7 +4194,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1111",
+      "id": "REL-1115",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-054",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1116",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-054",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1117",
       "from_id": "REF-010",
       "relation": "EVIDENCES",
       "to_id": "ING-054",
@@ -4170,7 +4218,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1132",
+      "id": "REL-1139",
       "from_id": "ING-056",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -4178,7 +4226,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1133",
+      "id": "REL-1140",
       "from_id": "ING-056",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -4186,7 +4234,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1134",
+      "id": "REL-1141",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -4194,7 +4242,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1135",
+      "id": "REL-1142",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-04",
@@ -4202,7 +4250,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1136",
+      "id": "REL-1143",
       "from_id": "ING-056",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -4210,7 +4258,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1137",
+      "id": "REL-1144",
       "from_id": "ING-056",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -4218,7 +4266,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1138",
+      "id": "REL-1145",
       "from_id": "ING-056",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -4226,7 +4274,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1139",
+      "id": "REL-1146",
       "from_id": "ING-056",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -4234,7 +4282,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1140",
+      "id": "REL-1147",
       "from_id": "ING-056",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -4242,7 +4290,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1141",
+      "id": "REL-1148",
       "from_id": "ING-056",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -4250,7 +4298,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1142",
+      "id": "REL-1149",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -4258,7 +4306,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1143",
+      "id": "REL-1150",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -4266,7 +4314,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1144",
+      "id": "REL-1151",
       "from_id": "ING-056",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SENS-04",
@@ -4274,7 +4322,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1145",
+      "id": "REL-1152",
       "from_id": "ING-056",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -4282,7 +4330,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1146",
+      "id": "REL-1153",
       "from_id": "ING-056",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -4290,7 +4338,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1147",
+      "id": "REL-1154",
       "from_id": "ING-056",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -4298,7 +4346,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1148",
+      "id": "REL-1155",
       "from_id": "ING-056",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -4306,7 +4354,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1149",
+      "id": "REL-1156",
       "from_id": "ING-056",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-01",
@@ -4314,7 +4362,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1150",
+      "id": "REL-1157",
       "from_id": "ING-056",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -4322,7 +4370,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1151",
+      "id": "REL-1158",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "POP-01",
@@ -4330,7 +4378,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1152",
+      "id": "REL-1159",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -4338,7 +4386,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1153",
+      "id": "REL-1160",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -4346,7 +4394,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1154",
+      "id": "REL-1161",
       "from_id": "ING-056",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -4354,7 +4402,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1155",
+      "id": "REL-1162",
       "from_id": "ING-056",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -4362,7 +4410,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1156",
+      "id": "REL-1163",
       "from_id": "ING-056",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -4370,7 +4418,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1157",
+      "id": "REL-1164",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-056",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1165",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-056",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1166",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -4378,7 +4442,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1158",
+      "id": "REL-1167",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -4386,7 +4450,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1159",
+      "id": "REL-1168",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -4394,7 +4458,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1160",
+      "id": "REL-1169",
       "from_id": "ING-057",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -4402,7 +4466,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1161",
+      "id": "REL-1170",
       "from_id": "ING-057",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -4410,7 +4474,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1162",
+      "id": "REL-1171",
       "from_id": "ING-057",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -4418,7 +4482,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1163",
+      "id": "REL-1172",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -4426,7 +4490,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1164",
+      "id": "REL-1173",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -4434,7 +4498,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1165",
+      "id": "REL-1174",
       "from_id": "ING-057",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -4442,7 +4506,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1166",
+      "id": "REL-1175",
       "from_id": "ING-057",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -4450,7 +4514,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1167",
+      "id": "REL-1176",
       "from_id": "ING-057",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -4458,7 +4522,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1168",
+      "id": "REL-1177",
       "from_id": "ING-057",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SENS-01",
@@ -4466,7 +4530,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1169",
+      "id": "REL-1178",
       "from_id": "ING-057",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SENS-04",
@@ -4474,7 +4538,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1170",
+      "id": "REL-1179",
       "from_id": "ING-057",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -4482,7 +4546,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1171",
+      "id": "REL-1180",
       "from_id": "ING-057",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -4490,7 +4554,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1172",
+      "id": "REL-1181",
       "from_id": "ING-057",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -4498,7 +4562,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1173",
+      "id": "REL-1182",
       "from_id": "ING-057",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -4506,7 +4570,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1174",
+      "id": "REL-1183",
       "from_id": "ING-057",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-02",
@@ -4514,7 +4578,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1175",
+      "id": "REL-1184",
       "from_id": "ING-057",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -4522,7 +4586,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1176",
+      "id": "REL-1185",
       "from_id": "ING-057",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-04",
@@ -4530,7 +4594,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1177",
+      "id": "REL-1186",
       "from_id": "ING-057",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -4538,7 +4602,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1178",
+      "id": "REL-1187",
       "from_id": "ING-057",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -4546,7 +4610,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1179",
+      "id": "REL-1188",
       "from_id": "ING-057",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -4554,7 +4618,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1180",
+      "id": "REL-1189",
       "from_id": "ING-057",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "POP-01",
@@ -4562,7 +4626,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1181",
+      "id": "REL-1190",
       "from_id": "ING-057",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-003",
@@ -4570,7 +4634,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1182",
+      "id": "REL-1191",
       "from_id": "ING-057",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -4578,7 +4642,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1183",
+      "id": "REL-1192",
       "from_id": "ING-057",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -4586,7 +4650,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1184",
+      "id": "REL-1193",
       "from_id": "REF-003",
       "relation": "EVIDENCES",
       "to_id": "ING-057",
@@ -4594,7 +4658,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1185",
+      "id": "REL-1194",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-057",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1195",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-057",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1196",
       "from_id": "ING-058",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -4602,7 +4682,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1186",
+      "id": "REL-1197",
       "from_id": "ING-058",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -4610,7 +4690,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1187",
+      "id": "REL-1198",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -4618,7 +4698,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1188",
+      "id": "REL-1199",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-04",
@@ -4626,7 +4706,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1189",
+      "id": "REL-1200",
       "from_id": "ING-058",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -4634,7 +4714,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1190",
+      "id": "REL-1201",
       "from_id": "ING-058",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -4642,7 +4722,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1191",
+      "id": "REL-1202",
       "from_id": "ING-058",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -4650,7 +4730,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1192",
+      "id": "REL-1203",
       "from_id": "ING-058",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -4658,7 +4738,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1193",
+      "id": "REL-1204",
       "from_id": "ING-058",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -4666,7 +4746,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1194",
+      "id": "REL-1205",
       "from_id": "ING-058",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -4674,7 +4754,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1195",
+      "id": "REL-1206",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -4682,7 +4762,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1196",
+      "id": "REL-1207",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -4690,7 +4770,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1197",
+      "id": "REL-1208",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-04",
@@ -4698,7 +4778,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1198",
+      "id": "REL-1209",
       "from_id": "ING-058",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -4706,7 +4786,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1199",
+      "id": "REL-1210",
       "from_id": "ING-058",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -4714,7 +4794,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1200",
+      "id": "REL-1211",
       "from_id": "ING-058",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -4722,7 +4802,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1201",
+      "id": "REL-1212",
       "from_id": "ING-058",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -4730,7 +4810,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1202",
+      "id": "REL-1213",
       "from_id": "ING-058",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -4738,7 +4818,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1203",
+      "id": "REL-1214",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "POP-01",
@@ -4746,7 +4826,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1204",
+      "id": "REL-1215",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -4754,7 +4834,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1205",
+      "id": "REL-1216",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -4762,7 +4842,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1206",
+      "id": "REL-1217",
       "from_id": "ING-058",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -4770,7 +4850,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1207",
+      "id": "REL-1218",
       "from_id": "ING-058",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -4778,7 +4858,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1208",
+      "id": "REL-1219",
       "from_id": "ING-058",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -4786,7 +4866,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1299",
+      "id": "REL-1220",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-058",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1221",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-058",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1318",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -4794,7 +4890,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1300",
+      "id": "REL-1319",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -4802,7 +4898,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1301",
+      "id": "REL-1320",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -4810,7 +4906,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1302",
+      "id": "REL-1321",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -4818,7 +4914,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1303",
+      "id": "REL-1322",
       "from_id": "ING-064",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -4826,7 +4922,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1304",
+      "id": "REL-1323",
       "from_id": "ING-064",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -4834,7 +4930,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1305",
+      "id": "REL-1324",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -4842,7 +4938,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1306",
+      "id": "REL-1325",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -4850,7 +4946,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1307",
+      "id": "REL-1326",
       "from_id": "ING-064",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -4858,7 +4954,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1308",
+      "id": "REL-1327",
       "from_id": "ING-064",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -4866,7 +4962,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1309",
+      "id": "REL-1328",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -4874,7 +4970,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1310",
+      "id": "REL-1329",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -4882,7 +4978,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1311",
+      "id": "REL-1330",
       "from_id": "ING-064",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SENS-04",
@@ -4890,7 +4986,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1312",
+      "id": "REL-1331",
       "from_id": "ING-064",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -4898,7 +4994,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1313",
+      "id": "REL-1332",
       "from_id": "ING-064",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -4906,7 +5002,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1314",
+      "id": "REL-1333",
       "from_id": "ING-064",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -4914,7 +5010,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1315",
+      "id": "REL-1334",
       "from_id": "ING-064",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -4922,7 +5018,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1316",
+      "id": "REL-1335",
       "from_id": "ING-064",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-02",
@@ -4930,7 +5026,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1317",
+      "id": "REL-1336",
       "from_id": "ING-064",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -4938,7 +5034,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1318",
+      "id": "REL-1337",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "POP-01",
@@ -4946,7 +5042,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1319",
+      "id": "REL-1338",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -4954,7 +5050,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1320",
+      "id": "REL-1339",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -4962,7 +5058,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1321",
+      "id": "REL-1340",
       "from_id": "ING-064",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -4970,7 +5066,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1322",
+      "id": "REL-1341",
       "from_id": "ING-064",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -4978,7 +5074,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1323",
+      "id": "REL-1342",
       "from_id": "ING-064",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -4986,7 +5082,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1324",
+      "id": "REL-1343",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-064",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1344",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-064",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1345",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -4994,7 +5106,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1325",
+      "id": "REL-1346",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -5002,7 +5114,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1326",
+      "id": "REL-1347",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5010,7 +5122,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1327",
+      "id": "REL-1348",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -5018,7 +5130,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1328",
+      "id": "REL-1349",
       "from_id": "ING-065",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-01",
@@ -5026,7 +5138,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1329",
+      "id": "REL-1350",
       "from_id": "ING-065",
       "relation": "TREATS_ACNE_TYPE",
       "to_id": "ACNE-02",
@@ -5034,7 +5146,7 @@
       "source": "增强版：机制/原料库"
     },
     {
-      "id": "REL-1330",
+      "id": "REL-1351",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-01",
@@ -5042,7 +5154,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1331",
+      "id": "REL-1352",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR_SEVERITY",
       "to_id": "SEV-02",
@@ -5050,7 +5162,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1332",
+      "id": "REL-1353",
       "from_id": "ING-065",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "SEV-03",
@@ -5058,7 +5170,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1333",
+      "id": "REL-1354",
       "from_id": "ING-065",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -5066,7 +5178,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1334",
+      "id": "REL-1355",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-02",
@@ -5074,7 +5186,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1335",
+      "id": "REL-1356",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-01",
@@ -5082,7 +5194,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1336",
+      "id": "REL-1357",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "SENS-04",
@@ -5090,7 +5202,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1337",
+      "id": "REL-1358",
       "from_id": "ING-065",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -5098,7 +5210,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1338",
+      "id": "REL-1359",
       "from_id": "ING-065",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -5106,7 +5218,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1339",
+      "id": "REL-1360",
       "from_id": "ING-065",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -5114,7 +5226,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1340",
+      "id": "REL-1361",
       "from_id": "ING-065",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -5122,7 +5234,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1341",
+      "id": "REL-1362",
       "from_id": "ING-065",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -5130,7 +5242,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1342",
+      "id": "REL-1363",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "POP-01",
@@ -5138,7 +5250,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1343",
+      "id": "REL-1364",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "POP-02",
@@ -5146,7 +5258,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1344",
+      "id": "REL-1365",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "POP-03",
@@ -5154,7 +5266,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1345",
+      "id": "REL-1366",
       "from_id": "ING-065",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -5162,7 +5274,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1346",
+      "id": "REL-1367",
       "from_id": "ING-065",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -5170,7 +5282,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1347",
+      "id": "REL-1368",
       "from_id": "ING-065",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -5178,7 +5290,23 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1348",
+      "id": "REL-1369",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-065",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1370",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-065",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1371",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -5186,7 +5314,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1349",
+      "id": "REL-1372",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-02",
@@ -5194,7 +5322,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1350",
+      "id": "REL-1373",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -5202,7 +5330,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1351",
+      "id": "REL-1374",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5210,7 +5338,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1352",
+      "id": "REL-1375",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-01",
@@ -5218,7 +5346,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1353",
+      "id": "REL-1376",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-02",
@@ -5226,7 +5354,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1354",
+      "id": "REL-1377",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -5234,7 +5362,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1355",
+      "id": "REL-1378",
       "from_id": "ING-055",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-04",
@@ -5242,7 +5370,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1356",
+      "id": "REL-1379",
       "from_id": "ING-055",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -5250,7 +5378,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1357",
+      "id": "REL-1380",
       "from_id": "ING-055",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -5258,7 +5386,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1358",
+      "id": "REL-1381",
       "from_id": "ING-055",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -5266,7 +5394,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1359",
+      "id": "REL-1382",
       "from_id": "ING-055",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -5274,7 +5402,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1360",
+      "id": "REL-1383",
       "from_id": "ING-055",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -5282,7 +5410,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1361",
+      "id": "REL-1384",
       "from_id": "ING-055",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-05",
@@ -5290,7 +5418,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1362",
+      "id": "REL-1385",
       "from_id": "ING-055",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-006",
@@ -5298,7 +5426,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1363",
+      "id": "REL-1386",
       "from_id": "ING-055",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -5306,7 +5434,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1364",
+      "id": "REL-1387",
       "from_id": "REF-006",
       "relation": "EVIDENCES",
       "to_id": "ING-055",
@@ -5314,7 +5442,15 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1365",
+      "id": "REL-1388",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-055",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1389",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
@@ -5322,7 +5458,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1366",
+      "id": "REL-1390",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-02",
@@ -5330,7 +5466,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1367",
+      "id": "REL-1391",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -5338,7 +5474,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1368",
+      "id": "REL-1392",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5346,7 +5482,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1369",
+      "id": "REL-1393",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-01",
@@ -5354,7 +5490,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1370",
+      "id": "REL-1394",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-02",
@@ -5362,7 +5498,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1371",
+      "id": "REL-1395",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -5370,7 +5506,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1372",
+      "id": "REL-1396",
       "from_id": "ING-059",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-04",
@@ -5378,7 +5514,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1373",
+      "id": "REL-1397",
       "from_id": "ING-059",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -5386,7 +5522,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1374",
+      "id": "REL-1398",
       "from_id": "ING-059",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -5394,7 +5530,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1375",
+      "id": "REL-1399",
       "from_id": "ING-059",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -5402,7 +5538,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1376",
+      "id": "REL-1400",
       "from_id": "ING-059",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -5410,7 +5546,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1377",
+      "id": "REL-1401",
       "from_id": "ING-059",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-03",
@@ -5418,7 +5554,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1378",
+      "id": "REL-1402",
       "from_id": "ING-059",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-05",
@@ -5426,7 +5562,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1379",
+      "id": "REL-1403",
       "from_id": "ING-059",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -5434,7 +5570,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1380",
+      "id": "REL-1404",
       "from_id": "ING-059",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -5442,7 +5578,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1381",
+      "id": "REL-1405",
       "from_id": "ING-059",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -5450,367 +5586,407 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1382",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-01",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1383",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-02",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1384",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-03",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1385",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-04",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1386",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-01",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1387",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-02",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1388",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-03",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1389",
-      "from_id": "ING-060",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-04",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1390",
-      "from_id": "ING-060",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-01",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1391",
-      "from_id": "ING-060",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-02",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1392",
-      "from_id": "ING-060",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-03",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1393",
-      "from_id": "ING-060",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-04",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1394",
-      "from_id": "ING-060",
-      "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-03",
-      "props": "confidence=中;evidence=原料库/文献/机制",
-      "source": "增强版：目标匹配"
-    },
-    {
-      "id": "REL-1395",
-      "from_id": "ING-060",
-      "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-05",
-      "props": "confidence=中;evidence=原料库/文献/机制",
-      "source": "增强版：目标匹配"
-    },
-    {
-      "id": "REL-1396",
-      "from_id": "ING-060",
-      "relation": "EVIDENCED_BY",
-      "to_id": "REF-007",
-      "props": "evidence=文献/原料库/产品资料",
-      "source": "增强版：证据链"
-    },
-    {
-      "id": "REL-1397",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-01",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1398",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-02",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1399",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-03",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1400",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-04",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1401",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-01",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1402",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-02",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1403",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-03",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1404",
-      "from_id": "ING-061",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-04",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1405",
-      "from_id": "ING-061",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-01",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
       "id": "REL-1406",
-      "from_id": "ING-061",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-02",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-059",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
     },
     {
       "id": "REL-1407",
-      "from_id": "ING-061",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-03",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1408",
-      "from_id": "ING-061",
-      "relation": "USABLE_IN_FORM",
-      "to_id": "FORM-04",
-      "props": "confidence=中;evidence=剂型/配方资料",
-      "source": "增强版：剂型适配"
-    },
-    {
-      "id": "REL-1409",
-      "from_id": "ING-061",
-      "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-03",
-      "props": "confidence=中;evidence=原料库/文献/机制",
-      "source": "增强版：目标匹配"
-    },
-    {
-      "id": "REL-1410",
-      "from_id": "ING-061",
-      "relation": "ACHIEVES_GOAL",
-      "to_id": "GOAL-05",
-      "props": "confidence=中;evidence=原料库/文献/机制",
-      "source": "增强版：目标匹配"
-    },
-    {
-      "id": "REL-1411",
-      "from_id": "ING-061",
-      "relation": "EVIDENCED_BY",
-      "to_id": "REF-007",
-      "props": "evidence=文献/原料库/产品资料",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "ING-059",
+      "props": "evidence=参考资料",
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1412",
-      "from_id": "ING-062",
+      "id": "REL-1408",
+      "from_id": "ING-060",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
       "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1409",
+      "from_id": "ING-060",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-02",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1410",
+      "from_id": "ING-060",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-03",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1411",
+      "from_id": "ING-060",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-04",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1412",
+      "from_id": "ING-060",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-01",
+      "props": "confidence=中;note=温和辅助成分",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1413",
-      "from_id": "ING-062",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-02",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1414",
-      "from_id": "ING-062",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-03",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1415",
-      "from_id": "ING-062",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SKIN-04",
-      "props": "confidence=中;evidence=原料库/机制分析",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1416",
-      "from_id": "ING-062",
-      "relation": "SUITABLE_FOR",
-      "to_id": "SENS-01",
-      "props": "confidence=中;note=温和辅助成分",
-      "source": "增强版：皮肤档案匹配"
-    },
-    {
-      "id": "REL-1417",
-      "from_id": "ING-062",
+      "from_id": "ING-060",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-02",
       "props": "confidence=中;note=温和辅助成分",
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1418",
-      "from_id": "ING-062",
+      "id": "REL-1414",
+      "from_id": "ING-060",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
       "props": "confidence=中;note=温和辅助成分",
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1419",
-      "from_id": "ING-062",
+      "id": "REL-1415",
+      "from_id": "ING-060",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-04",
       "props": "confidence=中;note=温和辅助成分",
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1420",
-      "from_id": "ING-062",
+      "id": "REL-1416",
+      "from_id": "ING-060",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1421",
-      "from_id": "ING-062",
+      "id": "REL-1417",
+      "from_id": "ING-060",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1422",
-      "from_id": "ING-062",
+      "id": "REL-1418",
+      "from_id": "ING-060",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1423",
-      "from_id": "ING-062",
+      "id": "REL-1419",
+      "from_id": "ING-060",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
       "props": "confidence=中;evidence=剂型/配方资料",
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1424",
-      "from_id": "ING-062",
+      "id": "REL-1420",
+      "from_id": "ING-060",
+      "relation": "ACHIEVES_GOAL",
+      "to_id": "GOAL-03",
+      "props": "confidence=中;evidence=原料库/文献/机制",
+      "source": "增强版：目标匹配"
+    },
+    {
+      "id": "REL-1421",
+      "from_id": "ING-060",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-05",
       "props": "confidence=中;evidence=原料库/文献/机制",
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1425",
-      "from_id": "ING-062",
+      "id": "REL-1422",
+      "from_id": "ING-060",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
       "props": "evidence=文献/原料库/产品资料",
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1426",
-      "from_id": "ING-063",
+      "id": "REL-1423",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-060",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1424",
+      "from_id": "ING-061",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-01",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1425",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-02",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1426",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-03",
       "props": "confidence=中;evidence=原料库/机制分析",
       "source": "增强版：皮肤档案匹配"
     },
     {
       "id": "REL-1427",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-04",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1428",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-01",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1429",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-02",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1430",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-03",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1431",
+      "from_id": "ING-061",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-04",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1432",
+      "from_id": "ING-061",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-01",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1433",
+      "from_id": "ING-061",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-02",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1434",
+      "from_id": "ING-061",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-03",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1435",
+      "from_id": "ING-061",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-04",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1436",
+      "from_id": "ING-061",
+      "relation": "ACHIEVES_GOAL",
+      "to_id": "GOAL-03",
+      "props": "confidence=中;evidence=原料库/文献/机制",
+      "source": "增强版：目标匹配"
+    },
+    {
+      "id": "REL-1437",
+      "from_id": "ING-061",
+      "relation": "ACHIEVES_GOAL",
+      "to_id": "GOAL-05",
+      "props": "confidence=中;evidence=原料库/文献/机制",
+      "source": "增强版：目标匹配"
+    },
+    {
+      "id": "REL-1438",
+      "from_id": "ING-061",
+      "relation": "EVIDENCED_BY",
+      "to_id": "REF-007",
+      "props": "evidence=文献/原料库/产品资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1439",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-061",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1440",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-01",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1441",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-02",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1442",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-03",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1443",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-04",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1444",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-01",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1445",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-02",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1446",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-03",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1447",
+      "from_id": "ING-062",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SENS-04",
+      "props": "confidence=中;note=温和辅助成分",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1448",
+      "from_id": "ING-062",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-01",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1449",
+      "from_id": "ING-062",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-02",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1450",
+      "from_id": "ING-062",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-03",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1451",
+      "from_id": "ING-062",
+      "relation": "USABLE_IN_FORM",
+      "to_id": "FORM-04",
+      "props": "confidence=中;evidence=剂型/配方资料",
+      "source": "增强版：剂型适配"
+    },
+    {
+      "id": "REL-1452",
+      "from_id": "ING-062",
+      "relation": "ACHIEVES_GOAL",
+      "to_id": "GOAL-05",
+      "props": "confidence=中;evidence=原料库/文献/机制",
+      "source": "增强版：目标匹配"
+    },
+    {
+      "id": "REL-1453",
+      "from_id": "ING-062",
+      "relation": "EVIDENCED_BY",
+      "to_id": "REF-007",
+      "props": "evidence=文献/原料库/产品资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1454",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-062",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1455",
+      "from_id": "ING-063",
+      "relation": "SUITABLE_FOR",
+      "to_id": "SKIN-01",
+      "props": "confidence=中;evidence=原料库/机制分析",
+      "source": "增强版：皮肤档案匹配"
+    },
+    {
+      "id": "REL-1456",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-02",
@@ -5818,7 +5994,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1428",
+      "id": "REL-1457",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-03",
@@ -5826,7 +6002,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1429",
+      "id": "REL-1458",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5834,7 +6010,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1430",
+      "id": "REL-1459",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-01",
@@ -5842,7 +6018,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1431",
+      "id": "REL-1460",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-02",
@@ -5850,7 +6026,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1432",
+      "id": "REL-1461",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-03",
@@ -5858,7 +6034,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1433",
+      "id": "REL-1462",
       "from_id": "ING-063",
       "relation": "SUITABLE_FOR",
       "to_id": "SENS-04",
@@ -5866,7 +6042,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1434",
+      "id": "REL-1463",
       "from_id": "ING-063",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-01",
@@ -5874,7 +6050,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1435",
+      "id": "REL-1464",
       "from_id": "ING-063",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-02",
@@ -5882,7 +6058,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1436",
+      "id": "REL-1465",
       "from_id": "ING-063",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-03",
@@ -5890,7 +6066,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1437",
+      "id": "REL-1466",
       "from_id": "ING-063",
       "relation": "USABLE_IN_FORM",
       "to_id": "FORM-04",
@@ -5898,7 +6074,7 @@
       "source": "增强版：剂型适配"
     },
     {
-      "id": "REL-1438",
+      "id": "REL-1467",
       "from_id": "ING-063",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-05",
@@ -5906,7 +6082,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1439",
+      "id": "REL-1468",
       "from_id": "ING-063",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -5914,7 +6090,15 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1440",
+      "id": "REL-1469",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-063",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1470",
       "from_id": "ING-001",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5922,7 +6106,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1441",
+      "id": "REL-1471",
       "from_id": "ING-001",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -5930,7 +6114,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1442",
+      "id": "REL-1472",
       "from_id": "ING-001",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -5938,7 +6122,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1443",
+      "id": "REL-1473",
       "from_id": "ING-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-001",
@@ -5946,7 +6130,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1444",
+      "id": "REL-1474",
       "from_id": "ING-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-002",
@@ -5954,7 +6138,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1445",
+      "id": "REL-1475",
       "from_id": "ING-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-003",
@@ -5962,7 +6146,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1446",
+      "id": "REL-1476",
       "from_id": "ING-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-004",
@@ -5970,7 +6154,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1447",
+      "id": "REL-1477",
       "from_id": "ING-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-009",
@@ -5978,7 +6162,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1448",
+      "id": "REL-1478",
       "from_id": "ING-002",
       "relation": "SUITABLE_FOR",
       "to_id": "SKIN-04",
@@ -5986,7 +6170,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1449",
+      "id": "REL-1479",
       "from_id": "ING-002",
       "relation": "CAUTION_FOR",
       "to_id": "SKIN-02",
@@ -5994,7 +6178,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1450",
+      "id": "REL-1480",
       "from_id": "ING-002",
       "relation": "CAUTION_FOR",
       "to_id": "POP-04",
@@ -6002,7 +6186,7 @@
       "source": "增强版：皮肤档案匹配"
     },
     {
-      "id": "REL-1451",
+      "id": "REL-1481",
       "from_id": "ING-002",
       "relation": "CONTRAINDICATED_FOR",
       "to_id": "POP-01",
@@ -6010,7 +6194,7 @@
       "source": "增强版：安全规则"
     },
     {
-      "id": "REL-1452",
+      "id": "REL-1482",
       "from_id": "ING-002",
       "relation": "ACHIEVES_GOAL",
       "to_id": "GOAL-04",
@@ -6018,7 +6202,7 @@
       "source": "增强版：目标匹配"
     },
     {
-      "id": "REL-1453",
+      "id": "REL-1483",
       "from_id": "ING-002",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-003",
@@ -6026,7 +6210,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1454",
+      "id": "REL-1484",
       "from_id": "ING-002",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -6034,7 +6218,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1455",
+      "id": "REL-1485",
       "from_id": "ING-002",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-009",
@@ -6042,7 +6226,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1456",
+      "id": "REL-1486",
       "from_id": "ING-045",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -6050,7 +6234,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1457",
+      "id": "REL-1487",
       "from_id": "ING-046",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -6058,7 +6242,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1458",
+      "id": "REL-1488",
       "from_id": "ING-047",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -6066,7 +6250,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1459",
+      "id": "REL-1489",
       "from_id": "ING-050",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-007",
@@ -6074,7 +6258,95 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1460",
+      "id": "REL-1490",
+      "from_id": "COMPAT-06",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-001",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1491",
+      "from_id": "COMPAT-06",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-059",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1492",
+      "from_id": "COMPAT-07",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-052",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1493",
+      "from_id": "COMPAT-07",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-055",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1494",
+      "from_id": "COMPAT-08",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-052",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1495",
+      "from_id": "COMPAT-08",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-063",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1496",
+      "from_id": "COMPAT-01",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-051",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1497",
+      "from_id": "COMPAT-02",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-053",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1498",
+      "from_id": "COMPAT-03",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-054",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1499",
+      "from_id": "COMPAT-04",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-055",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1500",
+      "from_id": "COMPAT-05",
+      "relation": "APPLIES_TO",
+      "to_id": "ING-052",
+      "props": "role=配伍原料",
+      "source": "增强版：配伍规则"
+    },
+    {
+      "id": "REL-1501",
       "from_id": "ING-001",
       "relation": "CONFLICTS_WITH",
       "to_id": "ING-051",
@@ -6082,7 +6354,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1461",
+      "id": "REL-1502",
       "from_id": "ING-001",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-055",
@@ -6090,7 +6362,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1462",
+      "id": "REL-1503",
       "from_id": "ING-001",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-052",
@@ -6098,7 +6370,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1463",
+      "id": "REL-1504",
       "from_id": "ING-001",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-054",
@@ -6106,7 +6378,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1464",
+      "id": "REL-1505",
       "from_id": "ING-001",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-059",
@@ -6114,7 +6386,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1465",
+      "id": "REL-1506",
       "from_id": "ING-002",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-055",
@@ -6122,7 +6394,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1466",
+      "id": "REL-1507",
       "from_id": "ING-002",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-059",
@@ -6130,7 +6402,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1467",
+      "id": "REL-1508",
       "from_id": "ING-053",
       "relation": "CONFLICTS_WITH",
       "to_id": "ING-045",
@@ -6138,7 +6410,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1468",
+      "id": "REL-1509",
       "from_id": "ING-054",
       "relation": "CONFLICTS_WITH",
       "to_id": "ING-046",
@@ -6146,7 +6418,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1469",
+      "id": "REL-1510",
       "from_id": "ING-051",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-055",
@@ -6154,7 +6426,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1470",
+      "id": "REL-1511",
       "from_id": "ING-051",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-063",
@@ -6162,7 +6434,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1471",
+      "id": "REL-1512",
       "from_id": "ING-057",
       "relation": "SYNERGIZES_WITH",
       "to_id": "ING-055",
@@ -6170,7 +6442,7 @@
       "source": "增强版：原料库/文献/产品资料"
     },
     {
-      "id": "REL-1472",
+      "id": "REL-1513",
       "from_id": "PROD-001",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6178,7 +6450,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1473",
+      "id": "REL-1514",
       "from_id": "PROD-001",
       "relation": "CONTAINS",
       "to_id": "ING-052",
@@ -6186,7 +6458,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1474",
+      "id": "REL-1515",
       "from_id": "PROD-001",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6194,7 +6466,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1475",
+      "id": "REL-1516",
       "from_id": "PROD-002",
       "relation": "CONTAINS",
       "to_id": "ING-053",
@@ -6202,7 +6474,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1476",
+      "id": "REL-1517",
       "from_id": "PROD-002",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6210,7 +6482,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1477",
+      "id": "REL-1518",
       "from_id": "PROD-003",
       "relation": "CONTAINS",
       "to_id": "ING-053",
@@ -6218,7 +6490,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1478",
+      "id": "REL-1519",
       "from_id": "PROD-003",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6226,7 +6498,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1479",
+      "id": "REL-1520",
       "from_id": "PROD-004",
       "relation": "CONTAINS",
       "to_id": "ING-053",
@@ -6234,7 +6506,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1480",
+      "id": "REL-1521",
       "from_id": "PROD-004",
       "relation": "CONTAINS",
       "to_id": "ING-064",
@@ -6242,7 +6514,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1481",
+      "id": "REL-1522",
       "from_id": "PROD-004",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6250,7 +6522,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1482",
+      "id": "REL-1523",
       "from_id": "PROD-005",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6258,7 +6530,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1483",
+      "id": "REL-1524",
       "from_id": "PROD-005",
       "relation": "CONTAINS",
       "to_id": "ING-058",
@@ -6266,7 +6538,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1484",
+      "id": "REL-1525",
       "from_id": "PROD-005",
       "relation": "CONTAINS",
       "to_id": "ING-065",
@@ -6274,7 +6546,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1485",
+      "id": "REL-1526",
       "from_id": "PROD-005",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6282,7 +6554,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1486",
+      "id": "REL-1527",
       "from_id": "PROD-006",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6290,7 +6562,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1487",
+      "id": "REL-1528",
       "from_id": "PROD-006",
       "relation": "CONTAINS",
       "to_id": "ING-052",
@@ -6298,7 +6570,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1488",
+      "id": "REL-1529",
       "from_id": "PROD-006",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6306,7 +6578,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1489",
+      "id": "REL-1530",
       "from_id": "PROD-007",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6314,7 +6586,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1490",
+      "id": "REL-1531",
       "from_id": "PROD-007",
       "relation": "CONTAINS",
       "to_id": "ING-054",
@@ -6322,7 +6594,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1491",
+      "id": "REL-1532",
       "from_id": "PROD-007",
       "relation": "CONTAINS",
       "to_id": "ING-056",
@@ -6330,7 +6602,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1492",
+      "id": "REL-1533",
       "from_id": "PROD-007",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6338,7 +6610,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1493",
+      "id": "REL-1534",
       "from_id": "PROD-008",
       "relation": "CONTAINS",
       "to_id": "ING-052",
@@ -6346,7 +6618,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1494",
+      "id": "REL-1535",
       "from_id": "PROD-008",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6354,7 +6626,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1495",
+      "id": "REL-1536",
       "from_id": "PROD-008",
       "relation": "CONTAINS",
       "to_id": "ING-053",
@@ -6362,7 +6634,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1496",
+      "id": "REL-1537",
       "from_id": "PROD-008",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6370,7 +6642,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1497",
+      "id": "REL-1538",
       "from_id": "PROD-009",
       "relation": "CONTAINS",
       "to_id": "ING-051",
@@ -6378,7 +6650,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1498",
+      "id": "REL-1539",
       "from_id": "PROD-009",
       "relation": "CONTAINS",
       "to_id": "ING-054",
@@ -6386,7 +6658,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1499",
+      "id": "REL-1540",
       "from_id": "PROD-009",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6394,7 +6666,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1500",
+      "id": "REL-1541",
       "from_id": "PROD-010",
       "relation": "CONTAINS",
       "to_id": "ING-054",
@@ -6402,7 +6674,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1501",
+      "id": "REL-1542",
       "from_id": "PROD-010",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6410,7 +6682,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1502",
+      "id": "REL-1543",
       "from_id": "PROD-010",
       "relation": "CONTAINS",
       "to_id": "ING-051",
@@ -6418,7 +6690,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1503",
+      "id": "REL-1544",
       "from_id": "PROD-010",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
@@ -6426,7 +6698,7 @@
       "source": "增强版：证据链"
     },
     {
-      "id": "REL-1504",
+      "id": "REL-1545",
       "from_id": "PROD-011",
       "relation": "CONTAINS",
       "to_id": "ING-001",
@@ -6434,7 +6706,7 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1505",
+      "id": "REL-1546",
       "from_id": "PROD-011",
       "relation": "CONTAINS",
       "to_id": "ING-054",
@@ -6442,11 +6714,195 @@
       "source": "增强版：产品资料"
     },
     {
-      "id": "REL-1506",
+      "id": "REL-1547",
       "from_id": "PROD-011",
       "relation": "EVIDENCED_BY",
       "to_id": "REF-008",
       "props": "evidence=产品资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1548",
+      "from_id": "REF-001",
+      "relation": "EVIDENCES",
+      "to_id": "ING-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1549",
+      "from_id": "REF-002",
+      "relation": "EVIDENCES",
+      "to_id": "ING-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1550",
+      "from_id": "REF-003",
+      "relation": "EVIDENCES",
+      "to_id": "ING-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1551",
+      "from_id": "REF-004",
+      "relation": "EVIDENCES",
+      "to_id": "ING-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1552",
+      "from_id": "REF-009",
+      "relation": "EVIDENCES",
+      "to_id": "ING-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1553",
+      "from_id": "REF-003",
+      "relation": "EVIDENCES",
+      "to_id": "ING-002",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1554",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-002",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1555",
+      "from_id": "REF-009",
+      "relation": "EVIDENCES",
+      "to_id": "ING-002",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1556",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-045",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1557",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-046",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1558",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-047",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1559",
+      "from_id": "REF-007",
+      "relation": "EVIDENCES",
+      "to_id": "ING-050",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1560",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-001",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1561",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-002",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1562",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-003",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1563",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-004",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1564",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-005",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1565",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-006",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1566",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-007",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1567",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-008",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1568",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-009",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1569",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-010",
+      "props": "evidence=参考资料",
+      "source": "增强版：证据链"
+    },
+    {
+      "id": "REL-1570",
+      "from_id": "REF-008",
+      "relation": "EVIDENCES",
+      "to_id": "PROD-011",
+      "props": "evidence=参考资料",
       "source": "增强版：证据链"
     }
   ]

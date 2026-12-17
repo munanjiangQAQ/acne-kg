@@ -1,539 +1,596 @@
-﻿﻿id,from_id,relation,to_id,props,source
-,ING-001,HAS_RULE,RULE-001,,限量表 Sheet1 R2
-,RULE-001,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R2
-,RULE-001,BASED_ON,REG-001,,限量表 Sheet1 R2
-,ING-001,HAS_RULE,RULE-002,,限量表 Sheet1 R3
-,RULE-002,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R3
-,RULE-002,BASED_ON,REG-001,,限量表 Sheet1 R3
-,ING-002,HAS_RULE,RULE-003,,限量表 Sheet1 R4
-,RULE-003,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R4
-,RULE-003,BASED_ON,REG-002,,限量表 Sheet1 R4
-,ING-003,HAS_RULE,RULE-004,,限量表 Sheet1 R5
-,RULE-004,BASED_ON,REG-002,,限量表 Sheet1 R5
-,ING-004,HAS_RULE,RULE-005,,限量表 Sheet1 R6
-,RULE-005,BASED_ON,REG-002,,限量表 Sheet1 R6
-,ING-005,HAS_RULE,RULE-006,,限量表 Sheet1 R7
-,RULE-006,BASED_ON,REG-002,,限量表 Sheet1 R7
-,ING-006,HAS_RULE,RULE-007,,限量表 Sheet1 R8
-,RULE-007,BASED_ON,REG-002,,限量表 Sheet1 R8
-,ING-007,HAS_RULE,RULE-008,,限量表 Sheet1 R9
-,RULE-008,BASED_ON,REG-002,,限量表 Sheet1 R9
-,ING-008,HAS_RULE,RULE-009,,限量表 Sheet1 R10
-,RULE-009,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R10
-,RULE-009,BASED_ON,REG-003,,限量表 Sheet1 R10
-,ING-009,HAS_RULE,RULE-010,,限量表 Sheet1 R11
-,RULE-010,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R11
-,RULE-010,BASED_ON,REG-004,,限量表 Sheet1 R11
-,ING-010,HAS_RULE,RULE-011,,限量表 Sheet1 R12
-,RULE-011,BASED_ON,REG-004,,限量表 Sheet1 R12
-,ING-011,HAS_RULE,RULE-012,,限量表 Sheet1 R13
-,RULE-012,BASED_ON,REG-004,,限量表 Sheet1 R13
-,ING-012,HAS_RULE,RULE-013,,限量表 Sheet1 R14
-,RULE-013,BASED_ON,REG-004,,限量表 Sheet1 R14
-,ING-013,HAS_RULE,RULE-014,,限量表 Sheet1 R15
-,RULE-014,BASED_ON,REG-004,,限量表 Sheet1 R15
-,ING-014,HAS_RULE,RULE-015,,限量表 Sheet1 R16
-,RULE-015,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R16
-,RULE-015,BASED_ON,REG-005,,限量表 Sheet1 R16
-,ING-015,HAS_RULE,RULE-016,,限量表 Sheet1 R17
-,RULE-016,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R17
-,RULE-016,BASED_ON,REG-006,,限量表 Sheet1 R17
-,ING-016,HAS_RULE,RULE-017,,限量表 Sheet1 R18
-,RULE-017,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R18
-,RULE-017,BASED_ON,REG-007,,限量表 Sheet1 R18
-,ING-017,HAS_RULE,RULE-018,,限量表 Sheet1 R19
-,RULE-018,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R19
-,RULE-018,BASED_ON,REG-008,,限量表 Sheet1 R19
-,ING-018,HAS_RULE,RULE-019,,限量表 Sheet1 R20
-,RULE-019,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R20
-,RULE-019,BASED_ON,REG-009,,限量表 Sheet1 R20
-,ING-019,HAS_RULE,RULE-020,,限量表 Sheet1 R21
-,RULE-020,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R21
-,RULE-020,BASED_ON,REG-010,,限量表 Sheet1 R21
-,ING-020,HAS_RULE,RULE-021,,限量表 Sheet1 R22
-,RULE-021,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R22
-,RULE-021,BASED_ON,REG-011,,限量表 Sheet1 R22
-,ING-021,HAS_RULE,RULE-022,,限量表 Sheet1 R23
-,RULE-022,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R23
-,RULE-022,BASED_ON,REG-012,,限量表 Sheet1 R23
-,ING-022,HAS_RULE,RULE-023,,限量表 Sheet1 R24
-,RULE-023,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R24
-,RULE-023,BASED_ON,REG-013,,限量表 Sheet1 R24
-,ING-023,HAS_RULE,RULE-024,,限量表 Sheet1 R25
-,RULE-024,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R25
-,RULE-024,BASED_ON,REG-014,,限量表 Sheet1 R25
-,ING-024,HAS_RULE,RULE-025,,限量表 Sheet1 R26
-,RULE-025,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R26
-,RULE-025,BASED_ON,REG-015,,限量表 Sheet1 R26
-,ING-025,HAS_RULE,RULE-026,,限量表 Sheet1 R27
-,RULE-026,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R27
-,RULE-026,BASED_ON,REG-016,,限量表 Sheet1 R27
-,ING-026,HAS_RULE,RULE-027,,限量表 Sheet1 R28
-,RULE-027,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R28
-,RULE-027,BASED_ON,REG-017,,限量表 Sheet1 R28
-,RULE-004,BELONGS_TO,ING-002,,限量表 Sheet1 R5
-,RULE-005,BELONGS_TO,ING-002,,限量表 Sheet1 R6
-,RULE-006,BELONGS_TO,ING-002,,限量表 Sheet1 R7
-,RULE-007,BELONGS_TO,ING-002,,限量表 Sheet1 R8
-,RULE-008,BELONGS_TO,ING-002,,限量表 Sheet1 R9
-,RULE-011,BELONGS_TO,ING-009,,限量表 Sheet1 R12
-,RULE-012,BELONGS_TO,ING-009,,限量表 Sheet1 R13
-,RULE-013,BELONGS_TO,ING-009,,限量表 Sheet1 R14
-,RULE-014,BELONGS_TO,ING-009,,限量表 Sheet1 R15
-,ROOT-001,CONTAINS,CT-001,,限量表.xlsx
-,ROOT-001,CONTAINS,CT-003,,限量表.xlsx
-,ROOT-001,CONTAINS,CT-004,,限量表.xlsx
-,COMPAT-02,APPLIES_TO,ING-045,confidence=高;evidence=原料相容性,原料相容性
-,COMPAT-03,APPLIES_TO,ING-046,confidence=高;evidence=原料相容性,原料相容性
-,COMPAT-04,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
-,COMPAT-06,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
-,ING-001,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学,皮肤科学
-,ING-001,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学,皮肤科学
-,ING-001,CONTRAINDICATED_FOR,SENS-01,confidence=中;evidence=皮肤科学;props=高浓度或长期使用,皮肤科学
-,ING-010,CONTRAINDICATED_FOR,SENS-01,confidence=中;evidence=皮肤科学;props=高浓度或长期使用,皮肤科学
-,COMPAT-01,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
-,ING-001,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
-,ING-001,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
-,ING-002,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
-,ING-001,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
-,ING-001,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
-,ING-002,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
-,ING-001,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,步骤3匹配（痤疮严重程度）
-,ING-002,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,步骤3匹配（痤疮严重程度）
-,ING-001,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
-,ING-001,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
-,ING-002,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
-,ING-001,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
-,ING-050,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
-,ING-001,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-001,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-001,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-001,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-002,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-002,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-002,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-002,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-045,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-045,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-045,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-046,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-046,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-046,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-047,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-047,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-047,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-047,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-050,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-050,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-050,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-050,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
-,ING-002,CONTRAINDICATED_FOR,SENS-01,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
-,ING-002,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
-,ING-001,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
-,ING-001,CAUTION_FOR,SENS-02,confidence=中;note=轻度敏感先局部试用、低浓度起步,步骤3匹配（敏感性）
-,ING-002,CAUTION_FOR,SENS-02,confidence=中;note=轻度敏感先局部试用、低浓度起步,步骤3匹配（敏感性）
-,ING-001,SUITABLE_FOR,SENS-03,confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤,步骤3匹配（敏感性）
-,ING-002,SUITABLE_FOR,SENS-03,confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤,步骤3匹配（敏感性）
-,ING-001,CONTRAINDICATED_FOR,POP-01,confidence=高;note=驻留类不得用于3岁以下儿童（香波除外）,限量表 Sheet1 R2 / 规范表3
-,ING-001,CAUTION_FOR,POP-02,confidence=中;note=高浓度/大面积使用前咨询医生,步骤3匹配（使用限制人群）
-,ING-001,CAUTION_FOR,POP-03,confidence=中;note=高浓度/大面积使用前咨询医生,步骤3匹配（使用限制人群）
-,ING-010,CAUTION_FOR,POP-04,confidence=中;note=有尼泊金酯类过敏史者避免,步骤3匹配（使用限制人群）
-,ING-019,CAUTION_FOR,POP-04,confidence=中;note=已知香料/苯甲醇过敏者避免,步骤3匹配（使用限制人群）
-,ING-002,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学,皮肤科学
-,ING-002,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学,皮肤科学
-,ING-051,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR,SKIN-02,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-051,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=临床研究/原料库,增强版：机制/原料库
-,ING-051,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=临床研究/原料库,增强版：机制/原料库
-,ING-051,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-051,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-051,SUITABLE_FOR,SENS-02,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-051,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-051,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-051,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-051,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-051,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-051,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-051,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-051,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-051,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-051,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-051,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-051,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-051,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-051,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-051,EVIDENCED_BY,REF-005,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-051,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,REF-005,EVIDENCES,ING-051,evidence=参考资料,增强版：证据链
-,ING-052,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-052,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-052,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部使用；可能有短暂刺痛,增强版：皮肤档案匹配
-,ING-052,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=AAD/系统评价,增强版：机制/原料库
-,ING-052,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=AAD/系统评价,增强版：机制/原料库
-,ING-052,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-052,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-052,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-052,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,SENS-02,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,SENS-01,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,SENS-04,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
-,ING-052,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-052,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-052,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-052,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-052,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-052,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-052,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-052,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-052,CAUTION_FOR,POP-01,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,POP-02,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,POP-03,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
-,ING-052,CAUTION_FOR,POP-04,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
-,ING-052,EVIDENCED_BY,REF-001,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-052,EVIDENCED_BY,REF-002,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-052,EVIDENCED_BY,REF-004,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-052,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,REF-001,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
-,REF-002,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
-,REF-004,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
-,ING-053,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-053,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-053,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤需配合保湿修护；避免与阴离子增稠剂同用,增强版：皮肤档案匹配
-,ING-053,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
-,ING-053,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
-,ING-053,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-053,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-053,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-053,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-053,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
-,ING-053,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-053,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-053,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-053,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-053,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-053,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-053,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-053,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-054,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-054,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-054,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤注意保湿搭配，避免与 EDTA 同批,增强版：皮肤档案匹配
-,ING-054,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-054,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-054,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-054,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-054,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-054,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-054,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-054,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-054,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-054,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-054,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-054,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-054,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-054,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-054,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-054,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-054,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-054,EVIDENCED_BY,REF-010,evidence=文献/原料库/产品资料,增强版：证据链
-,REF-010,EVIDENCES,ING-054,evidence=参考资料,增强版：证据链
-,ING-056,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-056,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,SKIN-02,confidence=中;note=干性/中性肌肤需评估耐受；避免高浓度与破损皮肤,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,SKIN-04,confidence=中;note=干性/中性肌肤需评估耐受；避免高浓度与破损皮肤,增强版：皮肤档案匹配
-,ING-056,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-056,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-056,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-056,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-056,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-056,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-056,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
-,ING-056,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-056,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-056,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-056,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-056,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-056,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-056,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-056,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-056,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-056,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-057,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-057,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-057,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-057,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护；使用期间注意防晒与保湿,增强版：皮肤档案匹配
-,ING-057,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-057,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
-,ING-057,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-057,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-057,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-057,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-057,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-057,CONTRAINDICATED_FOR,SENS-01,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
-,ING-057,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
-,ING-057,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-057,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-057,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-057,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-057,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-057,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-057,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-057,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-057,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-057,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-057,CONTRAINDICATED_FOR,POP-01,confidence=中;note=3岁以下儿童不宜使用α-羟基酸类去角质成分,增强版：皮肤档案匹配
-,ING-057,EVIDENCED_BY,REF-003,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-057,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-057,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,REF-003,EVIDENCES,ING-057,evidence=参考资料,增强版：证据链
-,ING-058,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-058,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,SKIN-02,confidence=中;note=干性/中性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,SKIN-04,confidence=中;note=干性/中性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
-,ING-058,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
-,ING-058,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
-,ING-058,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-058,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-058,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-058,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-058,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-058,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-058,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-058,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-058,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-058,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-058,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-058,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-058,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-064,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-064,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-064,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障；注意防晒,增强版：皮肤档案匹配
-,ING-064,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=产品资料/原料机制,增强版：机制/原料库
-,ING-064,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=产品资料/原料机制,增强版：机制/原料库
-,ING-064,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-064,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-064,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-064,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-064,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
-,ING-064,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-064,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-064,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-064,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-064,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-064,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-064,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-064,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-064,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-064,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-065,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-065,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-065,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
-,ING-065,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=产品资料/机制分析,增强版：机制/原料库
-,ING-065,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=产品资料/机制分析,增强版：机制/原料库
-,ING-065,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-065,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
-,ING-065,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
-,ING-065,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
-,ING-065,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-065,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-065,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-065,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-065,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-065,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-065,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
-,ING-065,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-065,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-055,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-055,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-055,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-055,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-055,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-055,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-055,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-055,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-055,EVIDENCED_BY,REF-006,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-055,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,REF-006,EVIDENCES,ING-055,evidence=参考资料,增强版：证据链
-,ING-059,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-059,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-059,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-059,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-059,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-059,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-059,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-059,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-059,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生,增强版：皮肤档案匹配
-,ING-059,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-059,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-060,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-060,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-060,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-060,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-060,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-060,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-060,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-060,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-060,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-061,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-061,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-061,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-061,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-061,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-061,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-061,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-061,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-061,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-062,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-062,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-062,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-062,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-062,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-062,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-062,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-062,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-063,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-063,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
-,ING-063,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-063,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-063,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-063,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
-,ING-063,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
-,ING-063,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
-,ING-001,SUITABLE_FOR,SKIN-04,confidence=中;note=中性肌肤可按需低浓度使用,增强版：皮肤档案匹配
-,ING-001,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部试用,增强版：皮肤档案匹配
-,ING-001,CAUTION_FOR,POP-04,confidence=中;note=过敏体质先局部试用,增强版：皮肤档案匹配
-,ING-001,EVIDENCED_BY,REF-001,evidence=文献/法规,增强版：证据链
-,ING-001,EVIDENCED_BY,REF-002,evidence=文献/法规,增强版：证据链
-,ING-001,EVIDENCED_BY,REF-003,evidence=文献/法规,增强版：证据链
-,ING-001,EVIDENCED_BY,REF-004,evidence=文献/法规,增强版：证据链
-,ING-001,EVIDENCED_BY,REF-009,evidence=文献/法规,增强版：证据链
-,ING-002,SUITABLE_FOR,SKIN-04,confidence=中;note=中性肌肤可按需低浓度使用,增强版：皮肤档案匹配
-,ING-002,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部试用,增强版：皮肤档案匹配
-,ING-002,CAUTION_FOR,POP-04,confidence=中;note=过敏体质先局部试用,增强版：皮肤档案匹配
-,ING-002,CONTRAINDICATED_FOR,POP-01,confidence=中;note=3岁以下儿童不宜使用α-羟基酸类去角质成分,增强版：安全规则
-,ING-002,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=扁桃酸/果酸促进角质代谢，有助于淡化色素,增强版：目标匹配
-,ING-002,EVIDENCED_BY,REF-003,evidence=文献/原料库/法规,增强版：证据链
-,ING-002,EVIDENCED_BY,REF-007,evidence=文献/原料库/法规,增强版：证据链
-,ING-002,EVIDENCED_BY,REF-009,evidence=文献/原料库/法规,增强版：证据链
-,ING-045,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
-,ING-046,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
-,ING-047,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
-,ING-050,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
-,ING-001,CONFLICTS_WITH,ING-051,confidence=中;note=pH<4 时烟酰胺部分转化为烟酸，刺激增加；建议 pH≥4.5 或错开使用,增强版：原料库/文献/产品资料
-,ING-001,SYNERGIZES_WITH,ING-055,confidence=中;note=泛醇缓冲水杨酸刺激；常见 1-5%,增强版：原料库/文献/产品资料
-,ING-001,SYNERGIZES_WITH,ING-052,confidence=中;note=水杨酸疏通毛孔 + 壬二酸抗炎抑菌；驻留需评估刺激,增强版：原料库/文献/产品资料
-,ING-001,SYNERGIZES_WITH,ING-054,confidence=中;note=水杨酸去角质 + PCA 锌控油；需评估刺激,增强版：原料库/文献/产品资料
-,ING-001,SYNERGIZES_WITH,ING-059,confidence=中;note=甘草酸二钾舒缓酸类刺激,增强版：原料库/文献/产品资料
-,ING-002,SYNERGIZES_WITH,ING-055,confidence=中;note=泛醇舒缓 AHA 刺激,增强版：原料库/文献/产品资料
-,ING-002,SYNERGIZES_WITH,ING-059,confidence=中;note=甘草酸二钾抗炎舒缓,增强版：原料库/文献/产品资料
-,ING-053,CONFLICTS_WITH,ING-045,confidence=中;note=阳离子季铵盐与阴离子卡波姆络合沉淀,增强版：原料库/文献/产品资料
-,ING-054,CONFLICTS_WITH,ING-046,confidence=中;note=EDTA 螯合锌离子，降低控油力,增强版：原料库/文献/产品资料
-,ING-051,SYNERGIZES_WITH,ING-055,confidence=中;note=烟酰胺+泛醇屏障修护/降低刺激,增强版：原料库/文献/产品资料
-,ING-051,SYNERGIZES_WITH,ING-063,confidence=中;note=烟酰胺+透明质酸钠保湿/屏障,增强版：原料库/文献/产品资料
-,ING-057,SYNERGIZES_WITH,ING-055,confidence=中;note=扁桃酸+泛醇降低刺激,增强版：原料库/文献/产品资料
-,PROD-001,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-001,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
-,PROD-001,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-002,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
-,PROD-002,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-003,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
-,PROD-003,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-004,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
-,PROD-004,CONTAINS,ING-064,evidence=产品资料核心成分,增强版：产品资料
-,PROD-004,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-005,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-005,CONTAINS,ING-058,evidence=产品资料核心成分,增强版：产品资料
-,PROD-005,CONTAINS,ING-065,evidence=产品资料核心成分,增强版：产品资料
-,PROD-005,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-006,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-006,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
-,PROD-006,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-007,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-007,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
-,PROD-007,CONTAINS,ING-056,evidence=产品资料核心成分,增强版：产品资料
-,PROD-007,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-008,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
-,PROD-008,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-008,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
-,PROD-008,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-009,CONTAINS,ING-051,evidence=产品资料核心成分,增强版：产品资料
-,PROD-009,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
-,PROD-009,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-010,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
-,PROD-010,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-010,CONTAINS,ING-051,evidence=产品资料核心成分,增强版：产品资料
-,PROD-010,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
-,PROD-011,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
-,PROD-011,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
-,PROD-011,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+﻿id,from_id,relation,to_id,props,source
+REL-001,ING-001,HAS_RULE,RULE-001,,限量表 Sheet1 R2
+REL-002,RULE-001,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R2
+REL-003,RULE-001,BASED_ON,REG-001,,限量表 Sheet1 R2
+REL-004,ING-001,HAS_RULE,RULE-002,,限量表 Sheet1 R3
+REL-005,RULE-002,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R3
+REL-006,RULE-002,BASED_ON,REG-001,,限量表 Sheet1 R3
+REL-007,ING-002,HAS_RULE,RULE-003,,限量表 Sheet1 R4
+REL-008,RULE-003,CLASSIFIED_AS,CT-001,,限量表 Sheet1 R4
+REL-009,RULE-003,BASED_ON,REG-002,,限量表 Sheet1 R4
+REL-010,ING-003,HAS_RULE,RULE-004,,限量表 Sheet1 R5
+REL-012,RULE-004,BASED_ON,REG-002,,限量表 Sheet1 R5
+REL-013,ING-004,HAS_RULE,RULE-005,,限量表 Sheet1 R6
+REL-015,RULE-005,BASED_ON,REG-002,,限量表 Sheet1 R6
+REL-016,ING-005,HAS_RULE,RULE-006,,限量表 Sheet1 R7
+REL-018,RULE-006,BASED_ON,REG-002,,限量表 Sheet1 R7
+REL-019,ING-006,HAS_RULE,RULE-007,,限量表 Sheet1 R8
+REL-021,RULE-007,BASED_ON,REG-002,,限量表 Sheet1 R8
+REL-022,ING-007,HAS_RULE,RULE-008,,限量表 Sheet1 R9
+REL-024,RULE-008,BASED_ON,REG-002,,限量表 Sheet1 R9
+REL-025,ING-008,HAS_RULE,RULE-009,,限量表 Sheet1 R10
+REL-026,RULE-009,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R10
+REL-027,RULE-009,BASED_ON,REG-003,,限量表 Sheet1 R10
+REL-028,ING-009,HAS_RULE,RULE-010,,限量表 Sheet1 R11
+REL-029,RULE-010,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R11
+REL-030,RULE-010,BASED_ON,REG-004,,限量表 Sheet1 R11
+REL-031,ING-010,HAS_RULE,RULE-011,,限量表 Sheet1 R12
+REL-033,RULE-011,BASED_ON,REG-004,,限量表 Sheet1 R12
+REL-034,ING-011,HAS_RULE,RULE-012,,限量表 Sheet1 R13
+REL-036,RULE-012,BASED_ON,REG-004,,限量表 Sheet1 R13
+REL-037,ING-012,HAS_RULE,RULE-013,,限量表 Sheet1 R14
+REL-039,RULE-013,BASED_ON,REG-004,,限量表 Sheet1 R14
+REL-040,ING-013,HAS_RULE,RULE-014,,限量表 Sheet1 R15
+REL-042,RULE-014,BASED_ON,REG-004,,限量表 Sheet1 R15
+REL-043,ING-014,HAS_RULE,RULE-015,,限量表 Sheet1 R16
+REL-044,RULE-015,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R16
+REL-045,RULE-015,BASED_ON,REG-005,,限量表 Sheet1 R16
+REL-046,ING-015,HAS_RULE,RULE-016,,限量表 Sheet1 R17
+REL-047,RULE-016,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R17
+REL-048,RULE-016,BASED_ON,REG-006,,限量表 Sheet1 R17
+REL-049,ING-016,HAS_RULE,RULE-017,,限量表 Sheet1 R18
+REL-050,RULE-017,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R18
+REL-051,RULE-017,BASED_ON,REG-007,,限量表 Sheet1 R18
+REL-052,ING-017,HAS_RULE,RULE-018,,限量表 Sheet1 R19
+REL-053,RULE-018,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R19
+REL-054,RULE-018,BASED_ON,REG-008,,限量表 Sheet1 R19
+REL-055,ING-018,HAS_RULE,RULE-019,,限量表 Sheet1 R20
+REL-056,RULE-019,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R20
+REL-057,RULE-019,BASED_ON,REG-009,,限量表 Sheet1 R20
+REL-058,ING-019,HAS_RULE,RULE-020,,限量表 Sheet1 R21
+REL-059,RULE-020,CLASSIFIED_AS,CT-003,,限量表 Sheet1 R21
+REL-060,RULE-020,BASED_ON,REG-010,,限量表 Sheet1 R21
+REL-061,ING-020,HAS_RULE,RULE-021,,限量表 Sheet1 R22
+REL-062,RULE-021,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R22
+REL-063,RULE-021,BASED_ON,REG-011,,限量表 Sheet1 R22
+REL-064,ING-021,HAS_RULE,RULE-022,,限量表 Sheet1 R23
+REL-065,RULE-022,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R23
+REL-066,RULE-022,BASED_ON,REG-012,,限量表 Sheet1 R23
+REL-067,ING-022,HAS_RULE,RULE-023,,限量表 Sheet1 R24
+REL-068,RULE-023,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R24
+REL-069,RULE-023,BASED_ON,REG-013,,限量表 Sheet1 R24
+REL-070,ING-023,HAS_RULE,RULE-024,,限量表 Sheet1 R25
+REL-071,RULE-024,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R25
+REL-072,RULE-024,BASED_ON,REG-014,,限量表 Sheet1 R25
+REL-073,ING-024,HAS_RULE,RULE-025,,限量表 Sheet1 R26
+REL-074,RULE-025,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R26
+REL-075,RULE-025,BASED_ON,REG-015,,限量表 Sheet1 R26
+REL-076,ING-025,HAS_RULE,RULE-026,,限量表 Sheet1 R27
+REL-077,RULE-026,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R27
+REL-078,RULE-026,BASED_ON,REG-016,,限量表 Sheet1 R27
+REL-079,ING-026,HAS_RULE,RULE-027,,限量表 Sheet1 R28
+REL-080,RULE-027,CLASSIFIED_AS,CT-004,,限量表 Sheet1 R28
+REL-081,RULE-027,BASED_ON,REG-017,,限量表 Sheet1 R28
+REL-082,RULE-004,BELONGS_TO,ING-002,,限量表 Sheet1 R5
+REL-083,RULE-005,BELONGS_TO,ING-002,,限量表 Sheet1 R6
+REL-084,RULE-006,BELONGS_TO,ING-002,,限量表 Sheet1 R7
+REL-085,RULE-007,BELONGS_TO,ING-002,,限量表 Sheet1 R8
+REL-086,RULE-008,BELONGS_TO,ING-002,,限量表 Sheet1 R9
+REL-087,RULE-011,BELONGS_TO,ING-009,,限量表 Sheet1 R12
+REL-088,RULE-012,BELONGS_TO,ING-009,,限量表 Sheet1 R13
+REL-089,RULE-013,BELONGS_TO,ING-009,,限量表 Sheet1 R14
+REL-090,RULE-014,BELONGS_TO,ING-009,,限量表 Sheet1 R15
+REL-091,ROOT-001,CONTAINS,CT-001,,限量表.xlsx
+REL-092,ROOT-001,CONTAINS,CT-003,,限量表.xlsx
+REL-093,ROOT-001,CONTAINS,CT-004,,限量表.xlsx
+REL-096,COMPAT-02,APPLIES_TO,ING-045,confidence=高;evidence=原料相容性,原料相容性
+REL-098,COMPAT-03,APPLIES_TO,ING-046,confidence=高;evidence=原料相容性,原料相容性
+REL-099,COMPAT-04,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
+REL-103,COMPAT-05,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
+REL-107,ING-001,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学,皮肤科学
+REL-108,ING-001,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学,皮肤科学
+REL-135,ING-001,CONTRAINDICATED_FOR,SENS-01,confidence=中;evidence=皮肤科学;props=高浓度或长期使用,皮肤科学
+REL-141,ING-010,CONTRAINDICATED_FOR,SENS-01,confidence=中;evidence=皮肤科学;props=高浓度或长期使用,皮肤科学
+REL-154,COMPAT-01,APPLIES_TO,ING-001,confidence=高;evidence=原料相容性,原料相容性
+REL-155,ING-001,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
+REL-156,ING-001,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
+REL-159,ING-002,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=机制分析,步骤3匹配（肤质/痤疮类型）
+REL-179,ING-001,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
+REL-180,ING-001,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
+REL-182,ING-002,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,步骤3匹配（痤疮严重程度）
+REL-194,ING-001,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,步骤3匹配（痤疮严重程度）
+REL-196,ING-002,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,步骤3匹配（痤疮严重程度）
+REL-200,ING-001,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
+REL-205,ING-001,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
+REL-207,ING-002,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
+REL-211,ING-001,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
+REL-237,ING-050,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=机制/功效宣称,步骤3匹配（目标/功效）
+REL-240,ING-001,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-241,ING-001,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-242,ING-001,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-243,ING-001,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-246,ING-002,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-247,ING-002,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-248,ING-002,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-249,ING-002,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-296,ING-045,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-297,ING-045,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-298,ING-045,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-299,ING-046,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-300,ING-046,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-301,ING-046,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-302,ING-047,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-303,ING-047,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-304,ING-047,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-305,ING-047,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-314,ING-050,USABLE_IN_FORM,FORM-01,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-315,ING-050,USABLE_IN_FORM,FORM-02,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-316,ING-050,USABLE_IN_FORM,FORM-03,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-317,ING-050,USABLE_IN_FORM,FORM-04,confidence=中;evidence=11款产品/剂型通用,步骤3匹配（剂型）
+REL-334,ING-002,CONTRAINDICATED_FOR,SENS-01,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
+REL-335,ING-002,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
+REL-336,ING-001,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免或遵医嘱,步骤3匹配（敏感性）
+REL-338,ING-001,CAUTION_FOR,SENS-02,confidence=中;note=轻度敏感先局部试用、低浓度起步,步骤3匹配（敏感性）
+REL-340,ING-002,CAUTION_FOR,SENS-02,confidence=中;note=轻度敏感先局部试用、低浓度起步,步骤3匹配（敏感性）
+REL-352,ING-001,SUITABLE_FOR,SENS-03,confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤,步骤3匹配（敏感性）
+REL-354,ING-002,SUITABLE_FOR,SENS-03,confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤,步骤3匹配（敏感性）
+REL-371,ING-001,CONTRAINDICATED_FOR,POP-01,confidence=高;note=驻留类不得用于3岁以下儿童（香波除外）,限量表 Sheet1 R2 / 规范表3
+REL-372,ING-001,CAUTION_FOR,POP-02,confidence=中;note=高浓度/大面积使用前咨询医生,步骤3匹配（使用限制人群）
+REL-373,ING-001,CAUTION_FOR,POP-03,confidence=中;note=高浓度/大面积使用前咨询医生,步骤3匹配（使用限制人群）
+REL-375,ING-010,CAUTION_FOR,POP-04,confidence=中;note=有尼泊金酯类过敏史者避免,步骤3匹配（使用限制人群）
+REL-376,ING-019,CAUTION_FOR,POP-04,confidence=中;note=已知香料/苯甲醇过敏者避免,步骤3匹配（使用限制人群）
+REL-377,ING-002,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学,皮肤科学
+REL-378,ING-002,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学,皮肤科学
+REL-1001,ING-051,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1002,ING-051,SUITABLE_FOR,SKIN-02,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1003,ING-051,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1004,ING-051,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1005,ING-051,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=临床研究/原料库,增强版：机制/原料库
+REL-1006,ING-051,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=临床研究/原料库,增强版：机制/原料库
+REL-1007,ING-051,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1008,ING-051,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1009,ING-051,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1010,ING-051,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1011,ING-051,SUITABLE_FOR,SENS-02,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1012,ING-051,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1013,ING-051,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1014,ING-051,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1015,ING-051,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1016,ING-051,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1017,ING-051,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1018,ING-051,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1019,ING-051,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1020,ING-051,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1021,ING-051,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1022,ING-051,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1023,ING-051,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1024,ING-051,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1025,ING-051,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1026,ING-051,EVIDENCED_BY,REF-005,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1027,ING-051,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1028,REF-005,EVIDENCES,ING-051,evidence=参考资料,增强版：证据链
+REL-1029,REF-007,EVIDENCES,ING-051,evidence=参考资料,增强版：证据链
+REL-1030,ING-052,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1031,ING-052,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1032,ING-052,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1033,ING-052,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部使用；可能有短暂刺痛,增强版：皮肤档案匹配
+REL-1034,ING-052,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=AAD/系统评价,增强版：机制/原料库
+REL-1035,ING-052,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=AAD/系统评价,增强版：机制/原料库
+REL-1036,ING-052,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1037,ING-052,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1038,ING-052,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1039,ING-052,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1040,ING-052,CAUTION_FOR,SENS-02,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
+REL-1041,ING-052,CAUTION_FOR,SENS-01,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
+REL-1042,ING-052,CAUTION_FOR,SENS-04,confidence=中;note=初期可能刺痛/瘙痒，先低浓度建立耐受,增强版：皮肤档案匹配
+REL-1043,ING-052,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1044,ING-052,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1045,ING-052,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1046,ING-052,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1047,ING-052,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1048,ING-052,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1049,ING-052,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1050,ING-052,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1051,ING-052,CAUTION_FOR,POP-01,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
+REL-1052,ING-052,CAUTION_FOR,POP-02,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
+REL-1053,ING-052,CAUTION_FOR,POP-03,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
+REL-1054,ING-052,CAUTION_FOR,POP-04,confidence=中;note=AAD 认为孕期通常可用，但需医生/标签确认；儿童及哺乳期先咨询专业人士,增强版：皮肤档案匹配
+REL-1055,ING-052,EVIDENCED_BY,REF-001,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1056,ING-052,EVIDENCED_BY,REF-002,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1057,ING-052,EVIDENCED_BY,REF-004,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1058,ING-052,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1059,REF-001,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
+REL-1060,REF-002,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
+REL-1061,REF-004,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
+REL-1062,REF-007,EVIDENCES,ING-052,evidence=参考资料,增强版：证据链
+REL-1063,ING-053,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1064,ING-053,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1065,ING-053,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1066,ING-053,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤需配合保湿修护；避免与阴离子增稠剂同用,增强版：皮肤档案匹配
+REL-1067,ING-053,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
+REL-1068,ING-053,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
+REL-1069,ING-053,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1070,ING-053,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1071,ING-053,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1072,ING-053,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1073,ING-053,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1074,ING-053,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1075,ING-053,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
+REL-1076,ING-053,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1077,ING-053,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1078,ING-053,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1079,ING-053,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1080,ING-053,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1081,ING-053,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1082,ING-053,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1083,ING-053,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1084,ING-053,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1085,ING-053,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1086,REF-007,EVIDENCES,ING-053,evidence=参考资料,增强版：证据链
+REL-1087,REF-008,EVIDENCES,ING-053,evidence=参考资料,增强版：证据链
+REL-1088,ING-054,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1089,ING-054,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1090,ING-054,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1091,ING-054,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤注意保湿搭配，避免与 EDTA 同批,增强版：皮肤档案匹配
+REL-1092,ING-054,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1093,ING-054,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1094,ING-054,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1095,ING-054,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1096,ING-054,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1097,ING-054,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1098,ING-054,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1099,ING-054,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1100,ING-054,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1101,ING-054,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1102,ING-054,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1103,ING-054,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1104,ING-054,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1105,ING-054,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1106,ING-054,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1107,ING-054,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1108,ING-054,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1109,ING-054,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1110,ING-054,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1111,ING-054,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1112,ING-054,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1113,ING-054,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1114,ING-054,EVIDENCED_BY,REF-010,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1115,REF-007,EVIDENCES,ING-054,evidence=参考资料,增强版：证据链
+REL-1116,REF-008,EVIDENCES,ING-054,evidence=参考资料,增强版：证据链
+REL-1117,REF-010,EVIDENCES,ING-054,evidence=参考资料,增强版：证据链
+REL-1139,ING-056,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1140,ING-056,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1141,ING-056,CAUTION_FOR,SKIN-02,confidence=中;note=干性/中性肌肤需评估耐受；避免高浓度与破损皮肤,增强版：皮肤档案匹配
+REL-1142,ING-056,CAUTION_FOR,SKIN-04,confidence=中;note=干性/中性肌肤需评估耐受；避免高浓度与破损皮肤,增强版：皮肤档案匹配
+REL-1143,ING-056,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1144,ING-056,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1145,ING-056,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1146,ING-056,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1147,ING-056,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1148,ING-056,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1149,ING-056,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1150,ING-056,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1151,ING-056,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
+REL-1152,ING-056,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1153,ING-056,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1154,ING-056,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1155,ING-056,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1156,ING-056,ACHIEVES_GOAL,GOAL-01,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1157,ING-056,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1158,ING-056,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1159,ING-056,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1160,ING-056,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1161,ING-056,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1162,ING-056,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1163,ING-056,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1164,REF-007,EVIDENCES,ING-056,evidence=参考资料,增强版：证据链
+REL-1165,REF-008,EVIDENCES,ING-056,evidence=参考资料,增强版：证据链
+REL-1166,ING-057,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1167,ING-057,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1168,ING-057,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1169,ING-057,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护；使用期间注意防晒与保湿,增强版：皮肤档案匹配
+REL-1170,ING-057,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1171,ING-057,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/机制分析,增强版：机制/原料库
+REL-1172,ING-057,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1173,ING-057,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1174,ING-057,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1175,ING-057,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1176,ING-057,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1177,ING-057,CONTRAINDICATED_FOR,SENS-01,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
+REL-1178,ING-057,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
+REL-1179,ING-057,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1180,ING-057,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1181,ING-057,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1182,ING-057,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1183,ING-057,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1184,ING-057,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1185,ING-057,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1186,ING-057,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1187,ING-057,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1188,ING-057,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1189,ING-057,CONTRAINDICATED_FOR,POP-01,confidence=中;note=3岁以下儿童不宜使用α-羟基酸类去角质成分,增强版：皮肤档案匹配
+REL-1190,ING-057,EVIDENCED_BY,REF-003,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1191,ING-057,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1192,ING-057,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1193,REF-003,EVIDENCES,ING-057,evidence=参考资料,增强版：证据链
+REL-1194,REF-007,EVIDENCES,ING-057,evidence=参考资料,增强版：证据链
+REL-1195,REF-008,EVIDENCES,ING-057,evidence=参考资料,增强版：证据链
+REL-1196,ING-058,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1197,ING-058,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1198,ING-058,CAUTION_FOR,SKIN-02,confidence=中;note=干性/中性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
+REL-1199,ING-058,CAUTION_FOR,SKIN-04,confidence=中;note=干性/中性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
+REL-1200,ING-058,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
+REL-1201,ING-058,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=原料库/产品资料,增强版：机制/原料库
+REL-1202,ING-058,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1203,ING-058,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1204,ING-058,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1205,ING-058,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1206,ING-058,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1207,ING-058,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1208,ING-058,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1209,ING-058,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1210,ING-058,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1211,ING-058,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1212,ING-058,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1213,ING-058,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1214,ING-058,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1215,ING-058,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1216,ING-058,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1217,ING-058,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1218,ING-058,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1219,ING-058,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1220,REF-007,EVIDENCES,ING-058,evidence=参考资料,增强版：证据链
+REL-1221,REF-008,EVIDENCES,ING-058,evidence=参考资料,增强版：证据链
+REL-1318,ING-064,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1319,ING-064,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1320,ING-064,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1321,ING-064,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障；注意防晒,增强版：皮肤档案匹配
+REL-1322,ING-064,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=产品资料/原料机制,增强版：机制/原料库
+REL-1323,ING-064,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=产品资料/原料机制,增强版：机制/原料库
+REL-1324,ING-064,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1325,ING-064,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1326,ING-064,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1327,ING-064,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1328,ING-064,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1329,ING-064,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1330,ING-064,CONTRAINDICATED_FOR,SENS-04,confidence=中;note=敏感/屏障受损时避免使用或遵医嘱,增强版：皮肤档案匹配
+REL-1331,ING-064,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1332,ING-064,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1333,ING-064,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1334,ING-064,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1335,ING-064,ACHIEVES_GOAL,GOAL-02,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1336,ING-064,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1337,ING-064,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1338,ING-064,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1339,ING-064,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1340,ING-064,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1341,ING-064,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1342,ING-064,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1343,REF-007,EVIDENCES,ING-064,evidence=参考资料,增强版：证据链
+REL-1344,REF-008,EVIDENCES,ING-064,evidence=参考资料,增强版：证据链
+REL-1345,ING-065,SUITABLE_FOR,SKIN-01,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1346,ING-065,SUITABLE_FOR,SKIN-03,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1347,ING-065,SUITABLE_FOR,SKIN-04,confidence=中;evidence=皮肤科学/原料库,增强版：皮肤档案匹配
+REL-1348,ING-065,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤需配合保湿；先局部试用,增强版：皮肤档案匹配
+REL-1349,ING-065,TREATS_ACNE_TYPE,ACNE-01,confidence=中;evidence=产品资料/机制分析,增强版：机制/原料库
+REL-1350,ING-065,TREATS_ACNE_TYPE,ACNE-02,confidence=中;evidence=产品资料/机制分析,增强版：机制/原料库
+REL-1351,ING-065,SUITABLE_FOR_SEVERITY,SEV-01,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1352,ING-065,SUITABLE_FOR_SEVERITY,SEV-02,confidence=中;note=仅作化妆品辅助匹配，中重度需就医,增强版：皮肤档案匹配
+REL-1353,ING-065,CONTRAINDICATED_FOR,SEV-03,confidence=中;note=重度痤疮建议皮肤科就诊，化妆品仅辅助,增强版：皮肤档案匹配
+REL-1354,ING-065,SUITABLE_FOR,SENS-03,confidence=中;note=正常/耐受肌肤,增强版：皮肤档案匹配
+REL-1355,ING-065,CAUTION_FOR,SENS-02,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1356,ING-065,CAUTION_FOR,SENS-01,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1357,ING-065,CAUTION_FOR,SENS-04,confidence=中;note=先低浓度局部试用；出现刺激即停用,增强版：皮肤档案匹配
+REL-1358,ING-065,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1359,ING-065,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1360,ING-065,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1361,ING-065,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1362,ING-065,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1363,ING-065,CAUTION_FOR,POP-01,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1364,ING-065,CAUTION_FOR,POP-02,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1365,ING-065,CAUTION_FOR,POP-03,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1366,ING-065,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生，先局部试用,增强版：皮肤档案匹配
+REL-1367,ING-065,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1368,ING-065,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1369,REF-007,EVIDENCES,ING-065,evidence=参考资料,增强版：证据链
+REL-1370,REF-008,EVIDENCES,ING-065,evidence=参考资料,增强版：证据链
+REL-1371,ING-055,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1372,ING-055,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1373,ING-055,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1374,ING-055,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1375,ING-055,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1376,ING-055,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1377,ING-055,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1378,ING-055,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1379,ING-055,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1380,ING-055,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1381,ING-055,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1382,ING-055,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1383,ING-055,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1384,ING-055,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1385,ING-055,EVIDENCED_BY,REF-006,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1386,ING-055,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1387,REF-006,EVIDENCES,ING-055,evidence=参考资料,增强版：证据链
+REL-1388,REF-007,EVIDENCES,ING-055,evidence=参考资料,增强版：证据链
+REL-1389,ING-059,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1390,ING-059,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1391,ING-059,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1392,ING-059,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1393,ING-059,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1394,ING-059,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1395,ING-059,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1396,ING-059,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1397,ING-059,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1398,ING-059,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1399,ING-059,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1400,ING-059,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1401,ING-059,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1402,ING-059,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1403,ING-059,CAUTION_FOR,POP-04,confidence=中;note=特殊人群使用前咨询医生,增强版：皮肤档案匹配
+REL-1404,ING-059,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1405,ING-059,EVIDENCED_BY,REF-008,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1406,REF-007,EVIDENCES,ING-059,evidence=参考资料,增强版：证据链
+REL-1407,REF-008,EVIDENCES,ING-059,evidence=参考资料,增强版：证据链
+REL-1408,ING-060,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1409,ING-060,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1410,ING-060,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1411,ING-060,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1412,ING-060,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1413,ING-060,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1414,ING-060,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1415,ING-060,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1416,ING-060,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1417,ING-060,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1418,ING-060,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1419,ING-060,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1420,ING-060,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1421,ING-060,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1422,ING-060,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1423,REF-007,EVIDENCES,ING-060,evidence=参考资料,增强版：证据链
+REL-1424,ING-061,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1425,ING-061,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1426,ING-061,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1427,ING-061,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1428,ING-061,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1429,ING-061,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1430,ING-061,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1431,ING-061,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1432,ING-061,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1433,ING-061,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1434,ING-061,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1435,ING-061,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1436,ING-061,ACHIEVES_GOAL,GOAL-03,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1437,ING-061,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1438,ING-061,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1439,REF-007,EVIDENCES,ING-061,evidence=参考资料,增强版：证据链
+REL-1440,ING-062,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1441,ING-062,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1442,ING-062,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1443,ING-062,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1444,ING-062,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1445,ING-062,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1446,ING-062,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1447,ING-062,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1448,ING-062,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1449,ING-062,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1450,ING-062,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1451,ING-062,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1452,ING-062,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1453,ING-062,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1454,REF-007,EVIDENCES,ING-062,evidence=参考资料,增强版：证据链
+REL-1455,ING-063,SUITABLE_FOR,SKIN-01,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1456,ING-063,SUITABLE_FOR,SKIN-02,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1457,ING-063,SUITABLE_FOR,SKIN-03,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1458,ING-063,SUITABLE_FOR,SKIN-04,confidence=中;evidence=原料库/机制分析,增强版：皮肤档案匹配
+REL-1459,ING-063,SUITABLE_FOR,SENS-01,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1460,ING-063,SUITABLE_FOR,SENS-02,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1461,ING-063,SUITABLE_FOR,SENS-03,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1462,ING-063,SUITABLE_FOR,SENS-04,confidence=中;note=温和辅助成分,增强版：皮肤档案匹配
+REL-1463,ING-063,USABLE_IN_FORM,FORM-01,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1464,ING-063,USABLE_IN_FORM,FORM-02,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1465,ING-063,USABLE_IN_FORM,FORM-03,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1466,ING-063,USABLE_IN_FORM,FORM-04,confidence=中;evidence=剂型/配方资料,增强版：剂型适配
+REL-1467,ING-063,ACHIEVES_GOAL,GOAL-05,confidence=中;evidence=原料库/文献/机制,增强版：目标匹配
+REL-1468,ING-063,EVIDENCED_BY,REF-007,evidence=文献/原料库/产品资料,增强版：证据链
+REL-1469,REF-007,EVIDENCES,ING-063,evidence=参考资料,增强版：证据链
+REL-1470,ING-001,SUITABLE_FOR,SKIN-04,confidence=中;note=中性肌肤可按需低浓度使用,增强版：皮肤档案匹配
+REL-1471,ING-001,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部试用,增强版：皮肤档案匹配
+REL-1472,ING-001,CAUTION_FOR,POP-04,confidence=中;note=过敏体质先局部试用,增强版：皮肤档案匹配
+REL-1473,ING-001,EVIDENCED_BY,REF-001,evidence=文献/法规,增强版：证据链
+REL-1474,ING-001,EVIDENCED_BY,REF-002,evidence=文献/法规,增强版：证据链
+REL-1475,ING-001,EVIDENCED_BY,REF-003,evidence=文献/法规,增强版：证据链
+REL-1476,ING-001,EVIDENCED_BY,REF-004,evidence=文献/法规,增强版：证据链
+REL-1477,ING-001,EVIDENCED_BY,REF-009,evidence=文献/法规,增强版：证据链
+REL-1478,ING-002,SUITABLE_FOR,SKIN-04,confidence=中;note=中性肌肤可按需低浓度使用,增强版：皮肤档案匹配
+REL-1479,ING-002,CAUTION_FOR,SKIN-02,confidence=中;note=干性肌肤先修护屏障，低浓度局部试用,增强版：皮肤档案匹配
+REL-1480,ING-002,CAUTION_FOR,POP-04,confidence=中;note=过敏体质先局部试用,增强版：皮肤档案匹配
+REL-1481,ING-002,CONTRAINDICATED_FOR,POP-01,confidence=中;note=3岁以下儿童不宜使用α-羟基酸类去角质成分,增强版：安全规则
+REL-1482,ING-002,ACHIEVES_GOAL,GOAL-04,confidence=中;evidence=扁桃酸/果酸促进角质代谢，有助于淡化色素,增强版：目标匹配
+REL-1483,ING-002,EVIDENCED_BY,REF-003,evidence=文献/原料库/法规,增强版：证据链
+REL-1484,ING-002,EVIDENCED_BY,REF-007,evidence=文献/原料库/法规,增强版：证据链
+REL-1485,ING-002,EVIDENCED_BY,REF-009,evidence=文献/原料库/法规,增强版：证据链
+REL-1486,ING-045,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
+REL-1487,ING-046,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
+REL-1488,ING-047,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
+REL-1489,ING-050,EVIDENCED_BY,REF-007,evidence=原料库,增强版：证据链
+REL-1490,COMPAT-06,APPLIES_TO,ING-001,role=配伍原料,增强版：配伍规则
+REL-1491,COMPAT-06,APPLIES_TO,ING-059,role=配伍原料,增强版：配伍规则
+REL-1492,COMPAT-07,APPLIES_TO,ING-052,role=配伍原料,增强版：配伍规则
+REL-1493,COMPAT-07,APPLIES_TO,ING-055,role=配伍原料,增强版：配伍规则
+REL-1494,COMPAT-08,APPLIES_TO,ING-052,role=配伍原料,增强版：配伍规则
+REL-1495,COMPAT-08,APPLIES_TO,ING-063,role=配伍原料,增强版：配伍规则
+REL-1496,COMPAT-01,APPLIES_TO,ING-051,role=配伍原料,增强版：配伍规则
+REL-1497,COMPAT-02,APPLIES_TO,ING-053,role=配伍原料,增强版：配伍规则
+REL-1498,COMPAT-03,APPLIES_TO,ING-054,role=配伍原料,增强版：配伍规则
+REL-1499,COMPAT-04,APPLIES_TO,ING-055,role=配伍原料,增强版：配伍规则
+REL-1500,COMPAT-05,APPLIES_TO,ING-052,role=配伍原料,增强版：配伍规则
+REL-1501,ING-001,CONFLICTS_WITH,ING-051,confidence=中;note=pH<4 时烟酰胺部分转化为烟酸，刺激增加；建议 pH≥4.5 或错开使用,增强版：原料库/文献/产品资料
+REL-1502,ING-001,SYNERGIZES_WITH,ING-055,confidence=中;note=泛醇缓冲水杨酸刺激；常见 1-5%,增强版：原料库/文献/产品资料
+REL-1503,ING-001,SYNERGIZES_WITH,ING-052,confidence=中;note=水杨酸疏通毛孔 + 壬二酸抗炎抑菌；驻留需评估刺激,增强版：原料库/文献/产品资料
+REL-1504,ING-001,SYNERGIZES_WITH,ING-054,confidence=中;note=水杨酸去角质 + PCA 锌控油；需评估刺激,增强版：原料库/文献/产品资料
+REL-1505,ING-001,SYNERGIZES_WITH,ING-059,confidence=中;note=甘草酸二钾舒缓酸类刺激,增强版：原料库/文献/产品资料
+REL-1506,ING-002,SYNERGIZES_WITH,ING-055,confidence=中;note=泛醇舒缓 AHA 刺激,增强版：原料库/文献/产品资料
+REL-1507,ING-002,SYNERGIZES_WITH,ING-059,confidence=中;note=甘草酸二钾抗炎舒缓,增强版：原料库/文献/产品资料
+REL-1508,ING-053,CONFLICTS_WITH,ING-045,confidence=中;note=阳离子季铵盐与阴离子卡波姆络合沉淀,增强版：原料库/文献/产品资料
+REL-1509,ING-054,CONFLICTS_WITH,ING-046,confidence=中;note=EDTA 螯合锌离子，降低控油力,增强版：原料库/文献/产品资料
+REL-1510,ING-051,SYNERGIZES_WITH,ING-055,confidence=中;note=烟酰胺+泛醇屏障修护/降低刺激,增强版：原料库/文献/产品资料
+REL-1511,ING-051,SYNERGIZES_WITH,ING-063,confidence=中;note=烟酰胺+透明质酸钠保湿/屏障,增强版：原料库/文献/产品资料
+REL-1512,ING-057,SYNERGIZES_WITH,ING-055,confidence=中;note=扁桃酸+泛醇降低刺激,增强版：原料库/文献/产品资料
+REL-1513,PROD-001,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1514,PROD-001,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
+REL-1515,PROD-001,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1516,PROD-002,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
+REL-1517,PROD-002,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1518,PROD-003,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
+REL-1519,PROD-003,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1520,PROD-004,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
+REL-1521,PROD-004,CONTAINS,ING-064,evidence=产品资料核心成分,增强版：产品资料
+REL-1522,PROD-004,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1523,PROD-005,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1524,PROD-005,CONTAINS,ING-058,evidence=产品资料核心成分,增强版：产品资料
+REL-1525,PROD-005,CONTAINS,ING-065,evidence=产品资料核心成分,增强版：产品资料
+REL-1526,PROD-005,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1527,PROD-006,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1528,PROD-006,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
+REL-1529,PROD-006,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1530,PROD-007,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1531,PROD-007,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
+REL-1532,PROD-007,CONTAINS,ING-056,evidence=产品资料核心成分,增强版：产品资料
+REL-1533,PROD-007,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1534,PROD-008,CONTAINS,ING-052,evidence=产品资料核心成分,增强版：产品资料
+REL-1535,PROD-008,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1536,PROD-008,CONTAINS,ING-053,evidence=产品资料核心成分,增强版：产品资料
+REL-1537,PROD-008,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1538,PROD-009,CONTAINS,ING-051,evidence=产品资料核心成分,增强版：产品资料
+REL-1539,PROD-009,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
+REL-1540,PROD-009,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1541,PROD-010,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
+REL-1542,PROD-010,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1543,PROD-010,CONTAINS,ING-051,evidence=产品资料核心成分,增强版：产品资料
+REL-1544,PROD-010,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1545,PROD-011,CONTAINS,ING-001,evidence=产品资料核心成分,增强版：产品资料
+REL-1546,PROD-011,CONTAINS,ING-054,evidence=产品资料核心成分,增强版：产品资料
+REL-1547,PROD-011,EVIDENCED_BY,REF-008,evidence=产品资料,增强版：证据链
+REL-1548,REF-001,EVIDENCES,ING-001,evidence=参考资料,增强版：证据链
+REL-1549,REF-002,EVIDENCES,ING-001,evidence=参考资料,增强版：证据链
+REL-1550,REF-003,EVIDENCES,ING-001,evidence=参考资料,增强版：证据链
+REL-1551,REF-004,EVIDENCES,ING-001,evidence=参考资料,增强版：证据链
+REL-1552,REF-009,EVIDENCES,ING-001,evidence=参考资料,增强版：证据链
+REL-1553,REF-003,EVIDENCES,ING-002,evidence=参考资料,增强版：证据链
+REL-1554,REF-007,EVIDENCES,ING-002,evidence=参考资料,增强版：证据链
+REL-1555,REF-009,EVIDENCES,ING-002,evidence=参考资料,增强版：证据链
+REL-1556,REF-007,EVIDENCES,ING-045,evidence=参考资料,增强版：证据链
+REL-1557,REF-007,EVIDENCES,ING-046,evidence=参考资料,增强版：证据链
+REL-1558,REF-007,EVIDENCES,ING-047,evidence=参考资料,增强版：证据链
+REL-1559,REF-007,EVIDENCES,ING-050,evidence=参考资料,增强版：证据链
+REL-1560,REF-008,EVIDENCES,PROD-001,evidence=参考资料,增强版：证据链
+REL-1561,REF-008,EVIDENCES,PROD-002,evidence=参考资料,增强版：证据链
+REL-1562,REF-008,EVIDENCES,PROD-003,evidence=参考资料,增强版：证据链
+REL-1563,REF-008,EVIDENCES,PROD-004,evidence=参考资料,增强版：证据链
+REL-1564,REF-008,EVIDENCES,PROD-005,evidence=参考资料,增强版：证据链
+REL-1565,REF-008,EVIDENCES,PROD-006,evidence=参考资料,增强版：证据链
+REL-1566,REF-008,EVIDENCES,PROD-007,evidence=参考资料,增强版：证据链
+REL-1567,REF-008,EVIDENCES,PROD-008,evidence=参考资料,增强版：证据链
+REL-1568,REF-008,EVIDENCES,PROD-009,evidence=参考资料,增强版：证据链
+REL-1569,REF-008,EVIDENCES,PROD-010,evidence=参考资料,增强版：证据链
+REL-1570,REF-008,EVIDENCES,PROD-011,evidence=参考资料,增强版：证据链

@@ -101,6 +101,8 @@
     const hi = Math.min(apA.ph[1], apB.ph[1]);
     if (lo > hi) return false;
     if (hasRel(a, 'CONFLICTS_WITH', b) || hasRel(b, 'CONFLICTS_WITH', a)) return false;
+    // 水杨酸×壬二酸仅在淋洗类同用（RULE/COMPAT-05）；默认选择时避免自动配对成不可用组合。
+    if (((a === 'ING-001' && b === 'ING-052') || (a === 'ING-052' && b === 'ING-001')) && state && state.p.form !== 'FORM-03') return false;
     return true;
   }
 
@@ -333,7 +335,7 @@
         return { error: '组合命中图谱 CONFLICTS_WITH：' + activeParams[a].name + ' × ' + activeParams[b].name + '。', code: 'conflict' };
       }
       if ((sel.indexOf('ING-001') >= 0 && sel.indexOf('ING-052') >= 0) && p.form !== 'FORM-03') {
-        return { error: '水杨酸 × 壬二酸仅在淋洗类同用（规则 COMPAT-06）；当前为 ' + nodeName(p.form) + '。', code: 'compat' };
+        return { error: '水杨酸 × 壬二酸仅在淋洗类同用（规则 COMPAT-05）；当前为 ' + nodeName(p.form) + '。', code: 'compat' };
       }
     }
     const optionLists = sel.map(id => concOptions(id, p));
@@ -367,16 +369,10 @@
     }
     if (!results.length) return { error: '所有浓度组合都被硬约束淘汰（可能是 AHA 总量>6% 或 水量/剂型约束）。' };
     results.sort((a, b) => b.overall - a.overall);
-    // one best per active set
-    const bestBySet = new Map();
-    results.forEach(r => {
-      const k = r.activeIds.slice().sort().join('|');
-      if (!bestBySet.has(k)) bestBySet.set(k, r);
-    });
-    const unique = Array.from(bestBySet.values()).sort((a, b) => b.overall - a.overall);
-    // pareto count on all metrics
-    const pareto = unique.filter(a => !unique.some(b => b !== a && ['efficacy', 'safety', 'stability', 'simplicity'].every(k => b.metrics[k] >= a.metrics[k]) && ['efficacy', 'safety', 'stability', 'simplicity'].some(k => b.metrics[k] > a.metrics[k])));
-    return { results: unique, allCount: results.length, rejected, paretoCount: pareto.length, comboCount: combos.length };
+    // 对全部可行浓度组合计算真实的帕累托前沿（4 个指标的非支配解），
+    // 同时把所有可行浓度组合作为备选方案；不再按活性组合强行压成 1 个。
+    const pareto = results.filter(a => !results.some(b => b !== a && ['efficacy', 'safety', 'stability', 'simplicity'].every(k => b.metrics[k] >= a.metrics[k]) && ['efficacy', 'safety', 'stability', 'simplicity'].some(k => b.metrics[k] > a.metrics[k])));
+    return { results: results.slice(0, 20), allCount: results.length, rejected, paretoCount: pareto.length, comboCount: combos.length };
   }
 
   // ---------- rendering ----------
@@ -405,7 +401,7 @@
         '<div class="s4-profile">' + esc(profileText) + '</div>' +
       '</div>' + warnSevere +
       '<section class="s4-box">' +
-        '<div class="s4-box-title">① 候选原料（推荐 / 谨慎可用）<span class="s4-hint">最多选 2 个；pH 不交叠的组合会被硬约束淘汰</span></div>' +
+        '<div class="s4-box-title">① 候选原料（推荐 / 谨慎可用）<span class="s4-hint">最多选 2 个；pH 不交叠时无法生成方案</span></div>' +
         '<div class="s4-chips">' + poolHtml + '</div>' +
         '<div class="s4-controls">' +
           '<label>优化权重：<select id="s4-weights">' + weightNames.map(k => '<option value="' + esc(k) + '" ' + (k === weightsKey ? 'selected' : '') + '>' + esc(weightCases[k].label || k) + '</option>').join('') + '</select></label>' +
@@ -454,7 +450,10 @@
     const isCaution = r.activeDetails.some(a => a.status === 'caution');
 
     const altHtml = calc.results.length > 1
-      ? '<div class="s4-alts"><span>备选方案：</span>' + calc.results.map((x, i) => '<button class="s4-alt-btn ' + (i === chosenAlt ? 'active' : '') + '" data-s4-alt="' + i + '">' + esc(x.activeNames.join(' + ')) + ' · ' + fmt(x.overall, 1) + '</button>').join('') + '</div>'
+      ? '<div class="s4-alts"><span>备选方案：</span>' + calc.results.map((x, i) => {
+          const altLabel = x.activeDetails.map(d => d.name + ' ' + fmt(d.conc, 1) + '%').join(' + ');
+          return '<button class="s4-alt-btn ' + (i === chosenAlt ? 'active' : '') + '" data-s4-alt="' + i + '">' + esc(altLabel) + ' · ' + fmt(x.overall, 1) + '</button>';
+        }).join('') + '</div>'
       : '';
 
     const flagsHtml = r.flags.map(f => '<li class="s4-flag ' + f.level + '"><span>' + (f.level === 'warn' ? '!' : f.level === 'info' ? 'i' : '✓') + '</span>' + esc(f.text) + '</li>').join('');
@@ -484,7 +483,7 @@
       '</div>' +
       altHtml +
       '<div class="s4-hero">' +
-        '<div class="s4-kicker">最佳配方草稿' + (isCaution ? ' · 含谨慎候选' : '') + '</div>' +
+        '<div class="s4-kicker">' + (chosenAlt === 0 ? '最佳配方草稿' : '备选配方草稿') + (isCaution ? ' · 含谨慎候选' : '') + '</div>' +
         '<h3>' + esc(r.activeNames.join(' + ')) + ' · ' + esc(nodeName(state.p.form)) + '</h3>' +
         '<div class="s4-hero-meta"><span>目标 pH ' + r.targetPH.toFixed(1) + '（窗口 ' + r.pHWindow[0].toFixed(1) + '–' + r.pHWindow[1].toFixed(1) + '）</span><span>水 ' + fmt(r.waterPct, 2) + '%</span><span>AHA总量 ' + fmt(r.ahaTotal, 1) + '%</span><span>协同边 ' + r.synergyCount + '</span></div>' +
         '<div class="s4-score"><b>' + fmt(r.overall, 1) + '</b><span>综合优化分 / 100</span></div>' +
