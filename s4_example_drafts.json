@@ -1,0 +1,2251 @@
+{
+  "default_oily_mild": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-01",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-03",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01",
+        "GOAL-02"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [
+      "ING-001"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-001"
+          ],
+          "activeNames": [
+            "水杨酸"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-001",
+              "name": "水杨酸",
+              "conc": 1.5,
+              "status": "recommended",
+              "score": 90,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-107",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学",
+                    "source": "皮肤科学"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-01",
+                  "rel": {
+                    "id": "REL-155",
+                    "from_id": "ING-001",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-01",
+                    "props": "confidence=中;evidence=机制分析",
+                    "source": "步骤3匹配（肤质/痤疮类型）"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-179",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "步骤3匹配（痤疮严重程度）"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-352",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤",
+                    "source": "步骤3匹配（敏感性）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-200",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-02",
+                  "rel": {
+                    "id": "REL-205",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-02",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-240",
+                    "from_id": "ING-001",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=11款产品/剂型通用",
+                    "source": "步骤3匹配（剂型）"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [
+                {
+                  "id": "RULE-001",
+                  "type": "Rule",
+                  "name": "水杨酸·驻留类产品·限用组分·≤2%",
+                  "en_name": "",
+                  "alias": "",
+                  "definition": "限量规则（限用组分）：水杨酸",
+                  "kind": "",
+                  "limit_value": "2",
+                  "unit": "%",
+                  "conditions": "驻留类产品；不得用于3岁以下儿童（香波除外）；不得用于口腔及可能接触黏膜的产品",
+                  "rule_type": "限用组分",
+                  "source": "表3 #8"
+                }
+              ],
+              "members": [],
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "flags": [
+                "水杨酸：光照易变色，需避光包装",
+                "酸类活性：需低 pH 体系；与烟酰胺同用注意 pH 冲突"
+              ]
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 89.6,
+              "pctLabel": "89.60%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "水杨酸",
+              "pct": 1.5,
+              "pctLabel": "1.50%",
+              "role": "角质溶解 / 疏通毛孔 / 控油",
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "nodeId": "ING-001",
+              "evidence": "步骤3：recommended（90 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "EDTA二钠",
+              "pct": 0.05,
+              "pctLabel": "0.05%",
+              "role": "螯合 / 稳定",
+              "basis": "0.02–0.1%；与 PCA 锌冲突时自动去除",
+              "nodeId": "ING-046",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "羟乙基纤维素",
+              "pct": 0.6,
+              "pctLabel": "0.60%",
+              "role": "非离子增稠 / 稳定",
+              "basis": "非离子增稠剂；用于低 pH 或季铵盐-73 配方替代卡波姆",
+              "nodeId": "EXT-001",
+              "evidence": "替代卡波姆（非离子增稠）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.8,
+              "pctLabel": "0.80%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 3.8"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "水杨酸",
+              "pct": 1.5,
+              "nodeId": "ING-001"
+            }
+          ],
+          "pHWindow": [
+            3.5,
+            4
+          ],
+          "targetPH": 3.8,
+          "waterPct": 89.6,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 15,
+          "metrics": {
+            "efficacy": 89.5,
+            "safety": 100,
+            "stability": 95,
+            "simplicity": 75.2
+          },
+          "overall": 93,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "info",
+              "text": "水杨酸：光照易变色，需避光包装；pH 3.5–4.0"
+            },
+            {
+              "level": "info",
+              "text": "低 pH 体系：防腐挑战/增稠需按酸性配方验证（卡波姆已按条件替换为 HEC）"
+            },
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050",
+            "ING-046"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.8
+          }
+        }
+      ],
+      "allCount": 4,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 4
+    }
+  },
+  "inflammatory": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-02",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-03",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01",
+        "GOAL-04"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [
+      "ING-051",
+      "ING-052"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-051",
+            "ING-052"
+          ],
+          "activeNames": [
+            "烟酰胺",
+            "壬二酸"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-051",
+              "name": "烟酰胺",
+              "conc": 4,
+              "status": "recommended",
+              "score": 90,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-1001",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学/原料库",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-02",
+                  "rel": {
+                    "id": "REL-1006",
+                    "from_id": "ING-051",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-02",
+                    "props": "confidence=中;evidence=临床研究/原料库",
+                    "source": "增强版：机制/原料库"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-1007",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-1010",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常/耐受肌肤",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-1018",
+                    "from_id": "ING-051",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-04",
+                  "rel": {
+                    "id": "REL-1020",
+                    "from_id": "ING-051",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-04",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-1014",
+                    "from_id": "ING-051",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=剂型/配方资料",
+                    "source": "增强版：剂型适配"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [],
+              "members": [],
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "flags": []
+            },
+            {
+              "id": "ING-052",
+              "name": "壬二酸",
+              "conc": 10,
+              "status": "recommended",
+              "score": 90,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-1029",
+                    "from_id": "ING-052",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学/原料库",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-02",
+                  "rel": {
+                    "id": "REL-1034",
+                    "from_id": "ING-052",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-02",
+                    "props": "confidence=中;evidence=AAD/系统评价",
+                    "source": "增强版：机制/原料库"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-1035",
+                    "from_id": "ING-052",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-1038",
+                    "from_id": "ING-052",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常/耐受肌肤",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-1046",
+                    "from_id": "ING-052",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-04",
+                  "rel": {
+                    "id": "REL-1049",
+                    "from_id": "ING-052",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-04",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-1042",
+                    "from_id": "ING-052",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=剂型/配方资料",
+                    "source": "增强版：剂型适配"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [],
+              "members": [],
+              "basis": "文献常用 5–15%；AAD 治疗页：壬二酸可开通毛孔、抗菌、抗炎并改善痘后色沉；需悬浮/高剪切体系（稳定性预筛 WARN）",
+              "flags": [
+                "壬二酸：需悬浮/高剪切体系，热储与离心验证",
+                "酸类活性：需低 pH 体系；与烟酰胺同用注意 pH 冲突"
+              ]
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 77.1,
+              "pctLabel": "77.10%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "烟酰胺",
+              "pct": 4,
+              "pctLabel": "4.00%",
+              "role": "控油 / 屏障修护 / 提亮",
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "nodeId": "ING-051",
+              "evidence": "步骤3：recommended（90 分）"
+            },
+            {
+              "phase": "C",
+              "name": "壬二酸",
+              "pct": 10,
+              "pctLabel": "10.00%",
+              "role": "抗炎 / 抑菌 / 角质正常化 / 提亮",
+              "basis": "文献常用 5–15%；AAD 治疗页：壬二酸可开通毛孔、抗菌、抗炎并改善痘后色沉；需悬浮/高剪切体系（稳定性预筛 WARN）",
+              "nodeId": "ING-052",
+              "evidence": "步骤3：recommended（90 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "卡波姆",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "增稠 / 稳定（阴离子型）",
+              "basis": "0.1–0.4%；需中和；低 pH 或季铵盐-73 时改用 HEC",
+              "nodeId": "ING-045",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "EDTA二钠",
+              "pct": 0.05,
+              "pctLabel": "0.05%",
+              "role": "螯合 / 稳定",
+              "basis": "0.02–0.1%；与 PCA 锌冲突时自动去除",
+              "nodeId": "ING-046",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "C",
+              "name": "硅酸铝镁",
+              "pct": 0.4,
+              "pctLabel": "0.40%",
+              "role": "悬浮稳定剂",
+              "basis": "用于壬二酸悬浮体系；需高剪切/热储/离心验证",
+              "nodeId": "EXT-003",
+              "evidence": "壬二酸悬浮体系"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.8,
+              "pctLabel": "0.80%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 4.8"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "烟酰胺",
+              "pct": 4,
+              "nodeId": "ING-051"
+            },
+            {
+              "name": "壬二酸",
+              "pct": 10,
+              "nodeId": "ING-052"
+            }
+          ],
+          "pHWindow": [
+            4.5,
+            5
+          ],
+          "targetPH": 4.8,
+          "waterPct": 77.1,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 17,
+          "metrics": {
+            "efficacy": 88.4,
+            "safety": 96,
+            "stability": 88,
+            "simplicity": 64.8
+          },
+          "overall": 89.4,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "warn",
+              "text": "壬二酸：需悬浮/高剪切（200目以下、3000–5000 rpm），热储/离心/冻融验证；见 WARN"
+            },
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050",
+            "ING-045",
+            "ING-046"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.8
+          }
+        }
+      ],
+      "allCount": 9,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 9
+    }
+  },
+  "dry": {
+    "profile": {
+      "skin": "SKIN-02",
+      "acne": "ACNE-01",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-03",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [
+      "ING-051"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-051"
+          ],
+          "activeNames": [
+            "烟酰胺"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-051",
+              "name": "烟酰胺",
+              "conc": 5,
+              "status": "recommended",
+              "score": 85,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-02",
+                  "rel": {
+                    "id": "REL-1002",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-02",
+                    "props": "confidence=中;evidence=皮肤科学/原料库",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-01",
+                  "rel": {
+                    "id": "REL-1005",
+                    "from_id": "ING-051",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-01",
+                    "props": "confidence=中;evidence=临床研究/原料库",
+                    "source": "增强版：机制/原料库"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-1007",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-1010",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常/耐受肌肤",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-1018",
+                    "from_id": "ING-051",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-1014",
+                    "from_id": "ING-051",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=剂型/配方资料",
+                    "source": "增强版：剂型适配"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [],
+              "members": [],
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "flags": []
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 86.5,
+              "pctLabel": "86.50%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "烟酰胺",
+              "pct": 5,
+              "pctLabel": "5.00%",
+              "role": "控油 / 屏障修护 / 提亮",
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "nodeId": "ING-051",
+              "evidence": "步骤3：recommended（85 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "卡波姆",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "增稠 / 稳定（阴离子型）",
+              "basis": "0.1–0.4%；需中和；低 pH 或季铵盐-73 时改用 HEC",
+              "nodeId": "ING-045",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "EDTA二钠",
+              "pct": 0.05,
+              "pctLabel": "0.05%",
+              "role": "螯合 / 稳定",
+              "basis": "0.02–0.1%；与 PCA 锌冲突时自动去除",
+              "nodeId": "ING-046",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.8,
+              "pctLabel": "0.80%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 5.5"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "烟酰胺",
+              "pct": 5,
+              "nodeId": "ING-051"
+            }
+          ],
+          "pHWindow": [
+            4.5,
+            6.5
+          ],
+          "targetPH": 5.5,
+          "waterPct": 86.5,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 15,
+          "metrics": {
+            "efficacy": 89,
+            "safety": 92,
+            "stability": 98,
+            "simplicity": 75.2
+          },
+          "overall": 91,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050",
+            "ING-045",
+            "ING-046"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.8
+          }
+        }
+      ],
+      "allCount": 3,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 3
+    }
+  },
+  "pregnancy": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-01",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-03",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01",
+        "GOAL-02"
+      ],
+      "populations": [
+        "POP-02"
+      ],
+      "current": []
+    },
+    "selection": [
+      "ING-001"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-001"
+          ],
+          "activeNames": [
+            "水杨酸"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-001",
+              "name": "水杨酸",
+              "conc": 1.5,
+              "status": "caution",
+              "score": 82,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-107",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学",
+                    "source": "皮肤科学"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-01",
+                  "rel": {
+                    "id": "REL-155",
+                    "from_id": "ING-001",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-01",
+                    "props": "confidence=中;evidence=机制分析",
+                    "source": "步骤3匹配（肤质/痤疮类型）"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-179",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "步骤3匹配（痤疮严重程度）"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-352",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤",
+                    "source": "步骤3匹配（敏感性）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-200",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-02",
+                  "rel": {
+                    "id": "REL-205",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-02",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-240",
+                    "from_id": "ING-001",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=11款产品/剂型通用",
+                    "source": "步骤3匹配（剂型）"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [
+                {
+                  "label": "孕期",
+                  "note": "confidence=中；note=高浓度/大面积使用前咨询医生",
+                  "rel": {
+                    "id": "REL-372",
+                    "from_id": "ING-001",
+                    "relation": "CAUTION_FOR",
+                    "to_id": "POP-02",
+                    "props": "confidence=中;note=高浓度/大面积使用前咨询医生",
+                    "source": "步骤3匹配（使用限制人群）"
+                  }
+                }
+              ],
+              "expertCautions": [],
+              "rules": [
+                {
+                  "id": "RULE-001",
+                  "type": "Rule",
+                  "name": "水杨酸·驻留类产品·限用组分·≤2%",
+                  "en_name": "",
+                  "alias": "",
+                  "definition": "限量规则（限用组分）：水杨酸",
+                  "kind": "",
+                  "limit_value": "2",
+                  "unit": "%",
+                  "conditions": "驻留类产品；不得用于3岁以下儿童（香波除外）；不得用于口腔及可能接触黏膜的产品",
+                  "rule_type": "限用组分",
+                  "source": "表3 #8"
+                }
+              ],
+              "members": [],
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "flags": [
+                "水杨酸：光照易变色，需避光包装",
+                "酸类活性：需低 pH 体系；与烟酰胺同用注意 pH 冲突"
+              ]
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 89.6,
+              "pctLabel": "89.60%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "水杨酸",
+              "pct": 1.5,
+              "pctLabel": "1.50%",
+              "role": "角质溶解 / 疏通毛孔 / 控油",
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "nodeId": "ING-001",
+              "evidence": "步骤3：caution（82 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "EDTA二钠",
+              "pct": 0.05,
+              "pctLabel": "0.05%",
+              "role": "螯合 / 稳定",
+              "basis": "0.02–0.1%；与 PCA 锌冲突时自动去除",
+              "nodeId": "ING-046",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "羟乙基纤维素",
+              "pct": 0.6,
+              "pctLabel": "0.60%",
+              "role": "非离子增稠 / 稳定",
+              "basis": "非离子增稠剂；用于低 pH 或季铵盐-73 配方替代卡波姆",
+              "nodeId": "EXT-001",
+              "evidence": "替代卡波姆（非离子增稠）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.8,
+              "pctLabel": "0.80%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 3.8"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "水杨酸",
+              "pct": 1.5,
+              "nodeId": "ING-001"
+            }
+          ],
+          "pHWindow": [
+            3.5,
+            4
+          ],
+          "targetPH": 3.8,
+          "waterPct": 89.6,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 15,
+          "metrics": {
+            "efficacy": 81.9,
+            "safety": 90,
+            "stability": 95,
+            "simplicity": 75.2
+          },
+          "overall": 86.6,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "info",
+              "text": "水杨酸：光照易变色，需避光包装；pH 3.5–4.0"
+            },
+            {
+              "level": "info",
+              "text": "低 pH 体系：防腐挑战/增稠需按酸性配方验证（卡波姆已按条件替换为 HEC）"
+            },
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050",
+            "ING-046"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.8
+          }
+        }
+      ],
+      "allCount": 4,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 4
+    }
+  },
+  "sensitive_skin": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-01",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-02",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01",
+        "GOAL-02"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [
+      "ING-051"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-051"
+          ],
+          "activeNames": [
+            "烟酰胺"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-051",
+              "name": "烟酰胺",
+              "conc": 5,
+              "status": "caution",
+              "score": 82,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-1001",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学/原料库",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-01",
+                  "rel": {
+                    "id": "REL-1005",
+                    "from_id": "ING-051",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-01",
+                    "props": "confidence=中;evidence=临床研究/原料库",
+                    "source": "增强版：机制/原料库"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-1007",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-02",
+                  "rel": {
+                    "id": "REL-1011",
+                    "from_id": "ING-051",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-02",
+                    "props": "confidence=中;note=正常/耐受肌肤",
+                    "source": "增强版：皮肤档案匹配"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-1018",
+                    "from_id": "ING-051",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=原料库/文献/机制",
+                    "source": "增强版：目标匹配"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-01",
+                  "rel": {
+                    "id": "REL-1014",
+                    "from_id": "ING-051",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-01",
+                    "props": "confidence=中;evidence=剂型/配方资料",
+                    "source": "增强版：剂型适配"
+                  }
+                }
+              ],
+              "gaps": [
+                {
+                  "label": "目标",
+                  "text": "图谱未建立「烟酰胺 → 去角质」的 ACHIEVES_GOAL 关系"
+                }
+              ],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [],
+              "members": [],
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "flags": []
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 86.5,
+              "pctLabel": "86.50%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "烟酰胺",
+              "pct": 5,
+              "pctLabel": "5.00%",
+              "role": "控油 / 屏障修护 / 提亮",
+              "basis": "原料库 R444 用途：美白、控油、抗炎、修护；PubMed 16766489：2% 烟酰胺减少皮脂分泌；pH 4.5–6.5 为常见稳定窗口",
+              "nodeId": "ING-051",
+              "evidence": "步骤3：caution（82 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "卡波姆",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "增稠 / 稳定（阴离子型）",
+              "basis": "0.1–0.4%；需中和；低 pH 或季铵盐-73 时改用 HEC",
+              "nodeId": "ING-045",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "EDTA二钠",
+              "pct": 0.05,
+              "pctLabel": "0.05%",
+              "role": "螯合 / 稳定",
+              "basis": "0.02–0.1%；与 PCA 锌冲突时自动去除",
+              "nodeId": "ING-046",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.8,
+              "pctLabel": "0.80%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 5.5"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "烟酰胺",
+              "pct": 5,
+              "nodeId": "ING-051"
+            }
+          ],
+          "pHWindow": [
+            4.5,
+            6.5
+          ],
+          "targetPH": 5.5,
+          "waterPct": 86.5,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 15,
+          "metrics": {
+            "efficacy": 86,
+            "safety": 84.5,
+            "stability": 98,
+            "simplicity": 75.2
+          },
+          "overall": 87.4,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050",
+            "ING-045",
+            "ING-046"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.8
+          }
+        }
+      ],
+      "allCount": 3,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 3
+    }
+  },
+  "rinse_cleanser": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-01",
+      "severity": "SEV-01",
+      "sensitivity": "SENS-03",
+      "form": "FORM-03",
+      "goals": [
+        "GOAL-01",
+        "GOAL-02"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [
+      "ING-001"
+    ],
+    "calc": {
+      "results": [
+        {
+          "activeIds": [
+            "ING-001"
+          ],
+          "activeNames": [
+            "水杨酸"
+          ],
+          "activeDetails": [
+            {
+              "id": "ING-001",
+              "name": "水杨酸",
+              "conc": 2,
+              "status": "recommended",
+              "score": 90,
+              "matches": [
+                {
+                  "label": "肤质",
+                  "targetId": "SKIN-01",
+                  "rel": {
+                    "id": "REL-107",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SKIN-01",
+                    "props": "confidence=中;evidence=皮肤科学",
+                    "source": "皮肤科学"
+                  }
+                },
+                {
+                  "label": "痤疮类型",
+                  "targetId": "ACNE-01",
+                  "rel": {
+                    "id": "REL-155",
+                    "from_id": "ING-001",
+                    "relation": "TREATS_ACNE_TYPE",
+                    "to_id": "ACNE-01",
+                    "props": "confidence=中;evidence=机制分析",
+                    "source": "步骤3匹配（肤质/痤疮类型）"
+                  }
+                },
+                {
+                  "label": "严重程度",
+                  "targetId": "SEV-01",
+                  "rel": {
+                    "id": "REL-179",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR_SEVERITY",
+                    "to_id": "SEV-01",
+                    "props": "confidence=中;note=仅作化妆品辅助匹配，中重度需就医",
+                    "source": "步骤3匹配（痤疮严重程度）"
+                  }
+                },
+                {
+                  "label": "敏感性",
+                  "targetId": "SENS-03",
+                  "rel": {
+                    "id": "REL-352",
+                    "from_id": "ING-001",
+                    "relation": "SUITABLE_FOR",
+                    "to_id": "SENS-03",
+                    "props": "confidence=中;note=正常皮肤；敏感时用禁忌/警示边过滤",
+                    "source": "步骤3匹配（敏感性）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-01",
+                  "rel": {
+                    "id": "REL-200",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-01",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "目标",
+                  "targetId": "GOAL-02",
+                  "rel": {
+                    "id": "REL-205",
+                    "from_id": "ING-001",
+                    "relation": "ACHIEVES_GOAL",
+                    "to_id": "GOAL-02",
+                    "props": "confidence=中;evidence=机制/功效宣称",
+                    "source": "步骤3匹配（目标/功效）"
+                  }
+                },
+                {
+                  "label": "剂型",
+                  "targetId": "FORM-03",
+                  "rel": {
+                    "id": "REL-242",
+                    "from_id": "ING-001",
+                    "relation": "USABLE_IN_FORM",
+                    "to_id": "FORM-03",
+                    "props": "confidence=中;evidence=11款产品/剂型通用",
+                    "source": "步骤3匹配（剂型）"
+                  }
+                }
+              ],
+              "gaps": [],
+              "cautions": [],
+              "expertCautions": [],
+              "rules": [
+                {
+                  "id": "RULE-002",
+                  "type": "Rule",
+                  "name": "水杨酸·淋洗类产品·限用组分·≤3%",
+                  "en_name": "",
+                  "alias": "",
+                  "definition": "限量规则（限用组分）：水杨酸",
+                  "kind": "",
+                  "limit_value": "3",
+                  "unit": "%",
+                  "conditions": "淋洗类产品",
+                  "rule_type": "限用组分",
+                  "source": "表3 #8"
+                }
+              ],
+              "members": [],
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "flags": [
+                "水杨酸：光照易变色，需避光包装",
+                "酸类活性：需低 pH 体系；与烟酰胺同用注意 pH 冲突"
+              ]
+            }
+          ],
+          "items": [
+            {
+              "phase": "A",
+              "name": "水",
+              "pct": 90.05,
+              "pctLabel": "90.05%",
+              "role": "溶剂 / 余量至 100%",
+              "basis": "余量计算",
+              "nodeId": "",
+              "evidence": "q.s. 至 100%"
+            },
+            {
+              "phase": "C",
+              "name": "水杨酸",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "角质溶解 / 疏通毛孔 / 控油",
+              "basis": "《规范》表3 #8：驻留类≤2%、淋洗类≤3%（3岁以下儿童禁用、避免口腔黏膜）；pH 3.5–4.0 为常用酸性体系工艺窗口",
+              "nodeId": "ING-001",
+              "evidence": "步骤3：recommended（90 分）"
+            },
+            {
+              "phase": "A",
+              "name": "泛醇",
+              "pct": 1,
+              "pctLabel": "1.00%",
+              "role": "保湿 / 修护 / 舒缓",
+              "basis": "泛醇 0.5–5%；PubMed 19753737 屏障修护/抗炎",
+              "nodeId": "ING-055",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "甘草酸二钾",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "抗炎 / 舒缓",
+              "basis": "0.1–1%；舒缓酸类刺激（配伍规则 COMPAT-07）",
+              "nodeId": "ING-059",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "尿囊素",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "舒缓 / 修护",
+              "basis": "常用 0.1–0.5%",
+              "nodeId": "ING-060",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "α-红没药醇",
+              "pct": 0.15,
+              "pctLabel": "0.15%",
+              "role": "抗炎 / 舒缓",
+              "basis": "常用 0.1–0.5%；油溶性需增溶",
+              "nodeId": "ING-061",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "B",
+              "name": "神经酰胺 NP",
+              "pct": 0.1,
+              "pctLabel": "0.10%",
+              "role": "屏障修护",
+              "basis": "屏障脂质；0.1–1%；油溶性需乳化/增溶",
+              "nodeId": "ING-062",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "透明质酸钠",
+              "pct": 0.2,
+              "pctLabel": "0.20%",
+              "role": "保湿",
+              "basis": "0.1–1%；高分子保湿",
+              "nodeId": "ING-063",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "丙二醇",
+              "pct": 2,
+              "pctLabel": "2.00%",
+              "role": "保湿 / 溶剂",
+              "basis": "2–4%；利于酸类溶解",
+              "nodeId": "ING-047",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "A",
+              "name": "甘油",
+              "pct": 3,
+              "pctLabel": "3.00%",
+              "role": "保湿",
+              "basis": "3–5%；基础保湿",
+              "nodeId": "ING-050",
+              "evidence": "步骤3 剂型适配辅助成分（USABLE_IN_FORM）"
+            },
+            {
+              "phase": "C",
+              "name": "PEG-40 氢化蓖麻油",
+              "pct": 0.3,
+              "pctLabel": "0.30%",
+              "role": "增溶剂",
+              "basis": "用于精油/脂溶性活性增溶；需粒径与刺激性验证",
+              "nodeId": "EXT-002",
+              "evidence": "增溶精油/脂溶性成分"
+            },
+            {
+              "phase": "D",
+              "name": "苯氧乙醇",
+              "pct": 0.5,
+              "pctLabel": "0.50%",
+              "role": "防腐剂（准用）",
+              "basis": "《规范》表4 #37：≤1%",
+              "nodeId": "ING-008",
+              "evidence": "《规范》表4 #37"
+            },
+            {
+              "phase": "E",
+              "name": "pH 调节剂（柠檬酸/氢氧化钠）",
+              "pct": null,
+              "pctLabel": "适量",
+              "role": "调 pH 至目标",
+              "basis": "按实测调节；不参与 100% 定量",
+              "nodeId": "",
+              "evidence": "目标 pH 3.8"
+            }
+          ],
+          "activeItems": [
+            {
+              "name": "水杨酸",
+              "pct": 2,
+              "nodeId": "ING-001"
+            }
+          ],
+          "pHWindow": [
+            3.5,
+            4
+          ],
+          "targetPH": 3.8,
+          "waterPct": 90.05,
+          "ahaTotal": 0,
+          "synergyCount": 2,
+          "rowCount": 13,
+          "metrics": {
+            "efficacy": 88.6,
+            "safety": 100,
+            "stability": 95,
+            "simplicity": 77.6
+          },
+          "overall": 92.8,
+          "weights": {
+            "efficacy": 0.45,
+            "safety": 0.3,
+            "stability": 0.2,
+            "simplicity": 0.05,
+            "label": "综合均衡"
+          },
+          "weightsKey": "balanced",
+          "flags": [
+            {
+              "level": "info",
+              "text": "水杨酸：光照易变色，需避光包装；pH 3.5–4.0"
+            },
+            {
+              "level": "info",
+              "text": "低 pH 体系：防腐挑战/增稠需按酸性配方验证（卡波姆已按条件替换为 HEC）"
+            },
+            {
+              "level": "info",
+              "text": "含油溶性辅助（红没药醇/神经酰胺）：已加 PEG-40 氢化蓖麻油增溶"
+            }
+          ],
+          "supportIds": [
+            "ING-055",
+            "ING-059",
+            "ING-060",
+            "ING-061",
+            "ING-062",
+            "ING-063",
+            "ING-047",
+            "ING-050"
+          ],
+          "preservative": {
+            "name": "苯氧乙醇",
+            "pct": 0.5
+          }
+        }
+      ],
+      "allCount": 4,
+      "rejected": 0,
+      "paretoCount": 1,
+      "comboCount": 4
+    }
+  },
+  "severe": {
+    "profile": {
+      "skin": "SKIN-01",
+      "acne": "ACNE-01",
+      "severity": "SEV-03",
+      "sensitivity": "SENS-03",
+      "form": "FORM-01",
+      "goals": [
+        "GOAL-01",
+        "GOAL-02"
+      ],
+      "populations": [],
+      "current": []
+    },
+    "selection": [],
+    "calc": {
+      "error": "请先在上方选择至少 1 个候选活性成分。"
+    }
+  }
+}

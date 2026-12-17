@@ -3,17 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>步骤3 · 祛痘成分匹配与推荐（增强版）</title>
-<link rel="stylesheet" href="s3_styles.css">
+<title>祛痘配方生成</title>
+<link rel="stylesheet" href="s4_styles.css">
 </head>
 <body>
 <header class="top">
   <div class="brand">
-    <span class="step">步骤 3 / 匹配与推理层</span>
-    <h1>祛痘成分匹配与推荐</h1>
+    <h1>祛痘配方生成</h1>
   </div>
-  <p class="sub">输入皮肤档案 → 知识图谱匹配 → 生成「可用原料集合」与「禁忌原料集合」，并给出每条依据</p>
-  <div class="top-right">数据：148 节点 / 538 关系<br>规范成分 + 皮肤档案 + 网络/原料库证据（增强版）</div>
 </header>
 
 <main class="layout">
@@ -111,20 +108,23 @@
     </form>
   </aside>
 
-  <section class="panel results-panel">
+  <section class="panel results-panel s4-result-panel">
     <div class="panel-head">
-      <h2>匹配结果</h2>
+      <h2>配方草稿与优化</h2>
       <span class="meta" id="result-meta"></span>
     </div>
-    <div class="results-body-wrap">
-      <div class="results-body" id="summary"></div>
-      <div class="results-body" id="results-body"></div>
+    <div id="s4-panel"></div>
+    <div style="display:none">
+      <div id="summary"></div>
+      <div id="results-body"></div>
     </div>
   </section>
 </main>
 
-<footer>步骤 3 匹配与推理层 · 增强版知识图谱交互演示 · 仅供科研训练，不替代医生诊断</footer>
+<footer>配方草稿为科研训练推演，未经小试/稳定性/微生物挑战验证，不替代医生诊断</footer>
 <script src="s3_graph_data.js"></script>
-<script src="s3_app.js"></script>
+<script src="s4_app.js"></script>
+<script src="s4_params.js"></script>
+<script src="s4_optimizer.js"></script>
 </body>
 </html>
