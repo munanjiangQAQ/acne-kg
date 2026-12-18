@@ -276,7 +276,7 @@
 
     var selectedActives = (state.actives || []).filter(function (a) { return selected.indexOf(a.ing.id) >= 0; });
     lines.push('');
-    lines.push('【当前选用的活性成分（步骤4候选）】');
+    lines.push('【当前选用的活性成分（候选）】');
     if (!selectedActives.length) lines.push('- 无。请让用户在上方候选原料中勾选。');
     selectedActives.forEach(function (a) {
       lines.push('● ' + a.ing.name + ' [' + a.ing.id + ']：状态=' + statusLabel(a.status) + '，匹配度=' + a.score);
