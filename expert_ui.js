@@ -15,8 +15,8 @@
   var SYSTEM_PROMPT = [
     '你是「祛痘配方与原料知识图谱」科研演示中的 AI 专家助手。',
     '必须遵守以下规则：',
-    '1. 只依据用户消息中【证据】部分提供的皮肤档案、图谱关系、规则、来源和【当前配方草稿】回答；不要使用证据之外的知识，不要编造。',
-    '2. 每个关键结论后标注证据编号，如 [REL-xxxx]、[RULE-xxx]、[REF-xxx]、[ING-xxx]；没有证据时明确写“证据不足”。',
+    '1. 只依据用户消息中【当前配方草稿】提供的内容回答；不要引用配方草稿中未出现的候选原料、其他图谱内容或外部知识，不要编造。',
+    '2. 每个关键结论后尽量标注配方草稿中的来源（如 [REL-xxxx]、[RULE-xxx]、[REF-xxx] 或草稿依据文字）；没有依据时明确写“证据不足”。',
     '3. 不得进行疾病诊断或开处方；遇到重度痤疮、3岁以下儿童、孕期/哺乳期、高度敏感/屏障受损要提示就医或咨询专业人士。',
     '4. 回答简洁，使用分点结构：结论 → 依据 → 限制/风险。'
   ].join('\n');
@@ -248,157 +248,50 @@
   }
 
   function buildContext(state, selected, result) {
-    var p = state.p || {};
     var lines = [];
-    function pn(id) { return nodeName(id); }
-    lines.push('【皮肤档案】');
-    lines.push('- 肤质：' + pn(p.skin));
-    lines.push('- 痤疮类型：' + pn(p.acne));
-    lines.push('- 严重程度：' + pn(p.severity));
-    lines.push('- 敏感性：' + pn(p.sensitivity));
-    lines.push('- 限制人群：' + ((p.populations && p.populations.length) ? p.populations.map(pn).join('、') : '无'));
-    lines.push('- 当前已在用：' + ((p.current && p.current.length) ? p.current.join('、') : '无'));
-    lines.push('- 正在使用/计划使用的剂型：' + pn(p.form));
-    lines.push('- 目标：' + ((p.goals && p.goals.length) ? p.goals.map(pn).join('、') : '未选择'));
-
-    lines.push('');
-    lines.push('【候选活性（图谱匹配结果；status 与匹配度来自规则参考）】');
-    (state.actives || []).forEach(function (a) {
-      lines.push('- ' + a.ing.name + ' [' + a.ing.id + ']：状态=' + statusLabel(a.status) + '，匹配度=' + a.score +
-        (a.status === 'forbidden' ? '（禁忌，不得使用）' : ''));
-      if (a.contras && a.contras.length) lines.push('  禁忌：' + a.contras.map(function (c) {
-        return (c.target || '') + (c.note ? '（' + c.note + '）' : '') + (c.rel ? ' [' + c.rel.id + ']' : '');
-      }).join('；'));
-      if (a.expertContra && a.expertContra.length) lines.push('  专家禁忌：' + a.expertContra.join('；'));
-      if (a.cautions && a.cautions.length) lines.push('  慎用：' + a.cautions.map(function (c) {
-        return (c.label || '') + (c.note ? '：' + c.note : '') + (c.rel ? ' [' + c.rel.id + ']' : '');
-      }).join('；'));
-      if (a.expertCaution && a.expertCaution.length) lines.push('  专家慎用：' + a.expertCaution.join('；'));
-      if (a.gaps && a.gaps.length) lines.push('  证据缺口：' + a.gaps.map(function (g) {
-        return (g.label || '') + '：' + (g.text || '');
-      }).join('；'));
-      if (a.matches && a.matches.length) lines.push('  正向匹配：' + a.matches.map(function (m) {
-        return (m.label || '') + '→' + nodeName(m.targetId) + (m.rel ? ' [' + m.rel.id + ']' : '');
-      }).join('；'));
-    });
-
-    var selectedActives = (state.actives || []).filter(function (a) { return selected.indexOf(a.ing.id) >= 0; });
-    lines.push('');
-    lines.push('【当前选用的活性成分（候选）】');
-    if (!selectedActives.length) lines.push('- 无。请让用户在上方候选原料中勾选。');
-    selectedActives.forEach(function (a) {
-      lines.push('● ' + a.ing.name + ' [' + a.ing.id + ']：状态=' + statusLabel(a.status) + '，匹配度=' + a.score);
-      if (a.rules && a.rules.length) {
-        lines.push('  法规限量/使用条件：');
-        a.rules.forEach(function (r) {
-          lines.push('  - [' + r.id + '] ' + r.name + '；限量=' + (r.limit_value || '—') + (r.unit || '') +
-            '；条件=' + (r.conditions || '—') + '；来源=' + (r.source || '—'));
-        });
-      }
-      var rels = [];
-      if (a.matches) a.matches.forEach(function (m) { if (m.rel) rels.push(m.rel); });
-      if (a.cautions) a.cautions.forEach(function (c) { if (c.rel) rels.push(c.rel); });
-      if (a.contras) a.contras.forEach(function (c) { if (c.rel) rels.push(c.rel); });
-      if (rels.length) {
-        var seen = {};
-        lines.push('  与皮肤档案直接相关的图谱关系：');
-        rels.forEach(function (r) {
-          if (seen[r.id]) return; seen[r.id] = true;
-          lines.push('  - ' + relLine(r));
-        });
-      }
-      var evRels = G.rels.filter(function (r) { return r.from_id === a.ing.id && r.relation === 'EVIDENCED_BY'; });
-      if (evRels.length) {
-        lines.push('  证据来源：');
-        evRels.forEach(function (r) {
-          var ref = byId.get(r.to_id);
-          if (ref) lines.push('  - [' + ref.id + '] ' + (ref.name || '') + '：' + (ref.definition || '') + (ref.url ? ' ' + ref.url : ''));
-        });
-      }
-    });
-
-    lines.push('');
-    lines.push('【当前配方草稿（配方草稿与优化结果，必须与实际页面显示一致）】');
+    lines.push('【当前配方草稿（唯一依据）】');
     var draft = currentFormulaDraft();
     if (!draft) {
-      lines.push('- 当前没有可用的配方草稿（可能未选择活性、浓度/pH 不交叠、组合冲突，或正在等待页面重新计算）。');
-    } else {
-      var calc = (window.S4_API && typeof window.S4_API.getLastCalc === 'function') ? window.S4_API.getLastCalc() : null;
-      var altIndex = (window.S4_API && typeof window.S4_API.getChosenAlt === 'function') ? window.S4_API.getChosenAlt() : 0;
-      lines.push('- 当前方案：' + (draft.activeNames || []).join(' + ') + ' · ' + nodeName(p.form) +
-        (altIndex > 0 ? '（备选方案 ' + altIndex + '）' : '（最佳方案）'));
-      lines.push('- 综合优化分：' + Number(draft.overall).toFixed(1) + ' / 100；目标 pH：' +
-        Number(draft.targetPH).toFixed(1) + '（pH 窗口 ' + draft.pHWindow[0].toFixed(1) + '–' + draft.pHWindow[1].toFixed(1) + '）');
-      lines.push('- 水：' + Number(draft.waterPct).toFixed(2) + '%；AHA 总量：' + Number(draft.ahaTotal).toFixed(1) + '%；协同边：' + (draft.synergyCount || 0));
-      if (draft.weights) {
-        lines.push('- 优化权重：' + (draft.weights.label || '') + '（功效 ' + Math.round(draft.weights.efficacy * 100) +
-          '%、安全 ' + Math.round(draft.weights.safety * 100) + '%、稳定 ' + Math.round(draft.weights.stability * 100) +
-          '%、简约 ' + Math.round(draft.weights.simplicity * 100) + '%）');
-      }
-      if (draft.metrics) {
-        lines.push('- 多目标评分：功效匹配 ' + Number(draft.metrics.efficacy).toFixed(1) +
-          '；安全性 ' + Number(draft.metrics.safety).toFixed(1) +
-          '；稳定性预筛 ' + Number(draft.metrics.stability).toFixed(1) +
-          '；配方简约度 ' + Number(draft.metrics.simplicity).toFixed(1));
-      }
-      lines.push('- 所选活性浓度：' + (draft.activeDetails || []).map(function (a) {
-        return a.name + ' ' + a.conc + '%';
-      }).join('；'));
-      lines.push('- 配方草稿（水余量至 100%；"适量"不参与定量）：');
-      (draft.items || []).forEach(function (it) {
-        lines.push('  - [' + it.phase + '] ' + it.name + ' | 作用=' + it.role + ' | 添加量=' + it.pctLabel +
-          (it.basis ? ' | 依据=' + it.basis : '') + (it.evidence ? ' | 图谱/证据=' + it.evidence : ''));
-      });
-      if (draft.flags && draft.flags.length) {
-        lines.push('- 稳定性预筛与工艺警告：');
-        draft.flags.forEach(function (f) {
-          lines.push('  - [' + f.level + '] ' + f.text);
-        });
-      }
-      if (calc) {
-        lines.push('- 组合与备选：可行浓度组合 ' + calc.allCount + ' 个；硬约束淘汰 ' + calc.rejected +
-          ' 个；当前为第 ' + (altIndex + 1) + ' / ' + ((calc.results && calc.results.length) || 1) + ' 个可选方案。');
-      }
+      lines.push('- 当前没有可用的配方草稿（未选择活性、浓度/pH 不交叠、组合冲突，或页面尚未重新计算）。');
+      return lines.join('\n');
     }
-
-    lines.push('');
-    lines.push('【图谱配伍规则（Compatibility 节点与适用对象）】');
-    G.nodes.filter(function (n) { return n.type === 'Compatibility'; }).forEach(function (n) {
-      var applies = G.rels.filter(function (r) {
-        return r.relation === 'APPLIES_TO' && (r.from_id === n.id || r.to_id === n.id);
-      }).map(function (r) {
-        return (r.from_id === n.id ? r.to_id : r.from_id);
-      }).map(nodeName);
-      var pairKey = String(n.name || '').split('·')[0].split('×').map(function (s) { return s.trim(); })
-        .filter(Boolean).sort().join('|');
-      var pairTriggered = (state.compatChecked || []).some(function (c) {
-        return c.both && c.info && c.info.pair &&
-          c.info.pair.slice().sort().join('|') === pairKey;
+    var calc = (window.S4_API && typeof window.S4_API.getLastCalc === 'function') ? window.S4_API.getLastCalc() : null;
+    var altIndex = (window.S4_API && typeof window.S4_API.getChosenAlt === 'function') ? window.S4_API.getChosenAlt() : 0;
+    lines.push('- 配方标题：' + (draft.activeNames || []).join(' + ') +
+      ((state && state.p) ? ' · ' + nodeName(state.p.form) : '') +
+      (altIndex > 0 ? '（备选方案 ' + altIndex + '）' : '（最佳方案）'));
+    lines.push('- 综合优化分：' + Number(draft.overall).toFixed(1) + ' / 100；目标 pH：' +
+      Number(draft.targetPH).toFixed(1) + '（pH 窗口 ' + draft.pHWindow[0].toFixed(1) + '–' + draft.pHWindow[1].toFixed(1) + '）');
+    lines.push('- 水：' + Number(draft.waterPct).toFixed(2) + '%；AHA 总量：' + Number(draft.ahaTotal).toFixed(1) + '%；协同边：' + (draft.synergyCount || 0));
+    if (draft.weights) {
+      lines.push('- 优化权重：' + (draft.weights.label || '') + '（功效 ' + Math.round(draft.weights.efficacy * 100) +
+        '%、安全 ' + Math.round(draft.weights.safety * 100) + '%、稳定 ' + Math.round(draft.weights.stability * 100) +
+        '%、简约 ' + Math.round(draft.weights.simplicity * 100) + '%）');
+    }
+    if (draft.metrics) {
+      lines.push('- 多目标评分：功效匹配 ' + Number(draft.metrics.efficacy).toFixed(1) +
+        '；安全性 ' + Number(draft.metrics.safety).toFixed(1) +
+        '；稳定性预筛 ' + Number(draft.metrics.stability).toFixed(1) +
+        '；配方简约度 ' + Number(draft.metrics.simplicity).toFixed(1));
+    }
+    lines.push('- 所选活性浓度：' + (draft.activeDetails || []).map(function (a) {
+      return a.name + ' ' + a.conc + '%' + (a.status === 'caution' ? '（谨慎可用）' : '');
+    }).join('；'));
+    lines.push('- 配方草稿（水余量至 100%；"适量"不参与定量）：');
+    (draft.items || []).forEach(function (it) {
+      lines.push('  - [' + it.phase + '] ' + it.name + ' | 作用=' + it.role + ' | 添加量=' + it.pctLabel +
+        (it.basis ? ' | 依据=' + it.basis : '') + (it.evidence ? ' | 图谱/证据=' + it.evidence : ''));
+    });
+    if (draft.flags && draft.flags.length) {
+      lines.push('- 稳定性预筛与工艺警告：');
+      draft.flags.forEach(function (f) {
+        lines.push('  - [' + f.level + '] ' + f.text);
       });
-      lines.push('- [' + n.id + '] ' + (n.name || '') + '：' + (n.definition || '') +
-        (applies.length ? '；适用=' + applies.join('、') : '') +
-        (n.source ? '；来源=' + n.source : ''));
-      if (pairTriggered) lines.push('  ** 本次候选组合命中此配伍规则（条目同时出现在本轮候选中）');
-    });
-
-    lines.push('');
-    lines.push('【图谱参考来源 Reference】');
-    G.nodes.filter(function (n) { return n.type === 'Reference'; }).forEach(function (n) {
-      lines.push('- [' + n.id + '] ' + (n.name || '') + '：' + (n.definition || '') + (n.url ? ' ' + n.url : ''));
-    });
-
-    lines.push('');
-    lines.push('【专家规则推理结果（本地前向链式推理 + 冲突消解）】');
-    lines.push('命中 ' + (result.fired || []).length + ' 条；有效 ' + (result.effective || []).length +
-      ' 条；被压制 ' + (result.suppressed || []).length + ' 条；推理轮次 ' + (result.iterations || 0));
-    (result.fired || []).forEach(function (f) {
-      lines.push('- [' + f.id + '] ' + f.name + '（优先级 ' + f.priority + '，置信度 ' + f.confidence +
-        (f.suppressed ? '，被 ' + (f.suppressedBy || '高优先级规则') + ' 压制，不生效' : '') + '）；THEN：' + f.then);
-      (f.evidence || []).forEach(function (e) {
-        lines.push('  依据：' + (e.kind === 'rel' ? relEvidenceText(e) : (e.text || '')));
-      });
-    });
-
+    }
+    if (calc) {
+      lines.push('- 组合与备选：可行浓度组合 ' + calc.allCount + ' 个；硬约束淘汰 ' + calc.rejected +
+        ' 个；当前为第 ' + (altIndex + 1) + ' / ' + ((calc.results && calc.results.length) || 1) + ' 个可选方案。');
+    }
     return lines.join('\n');
   }
 
@@ -501,8 +394,8 @@
     if (pre) pre.textContent = SYSTEM_PROMPT + '\n\n' + ctx;
     var qEl = $('s5-question');
     var question = (qEl && qEl.value ? qEl.value : '').trim() ||
-      '请基于当前皮肤档案与图谱证据，解释专家规则的主要结论，列出关键依据，并指出需要注意的风险。';
-    var userPrompt = '以下是本次分析的全部证据（请只依据它们回答）：\n\n' + ctx + '\n\n【用户问题】\n' + question;
+      '请只基于当前配方草稿，简要说明配方组成、浓度与 pH 是否符合依据，并指出需要关注的风险。';
+    var userPrompt = '以下是当前配方草稿（唯一依据；请只依据它回答）：\n\n' + ctx + '\n\n【用户问题】\n' + question;
     var btn = $('s5-ask');
     asking = true;
     if (btn) btn.disabled = true;
