@@ -15,7 +15,7 @@
   var SYSTEM_PROMPT = [
     '你是「祛痘配方与原料知识图谱」科研演示中的 AI 专家助手。',
     '必须遵守以下规则：',
-    '1. 只依据用户消息中【证据】部分提供的皮肤档案、图谱关系、规则与来源回答；不要使用证据之外的知识，不要编造。',
+    '1. 只依据用户消息中【证据】部分提供的皮肤档案、图谱关系、规则、来源和【当前配方草稿】回答；不要使用证据之外的知识，不要编造。',
     '2. 每个关键结论后标注证据编号，如 [REL-xxxx]、[RULE-xxx]、[REF-xxx]、[ING-xxx]；没有证据时明确写“证据不足”。',
     '3. 不得进行疾病诊断或开处方；遇到重度痤疮、3岁以下儿童、孕期/哺乳期、高度敏感/屏障受损要提示就医或咨询专业人士。',
     '4. 回答简洁，使用分点结构：结论 → 依据 → 限制/风险。'
@@ -41,6 +41,14 @@
   }
   function relEvidenceText(r) {
     return relLine(r);
+  }
+  function currentFormulaDraft() {
+    try {
+      if (window.S4_API && typeof window.S4_API.getCurrentResult === 'function') {
+        return window.S4_API.getCurrentResult();
+      }
+    } catch (e) { /* ignore */ }
+    return null;
   }
   function statusLabel(status) {
     return status === 'recommended' ? '推荐' :
@@ -310,6 +318,50 @@
     });
 
     lines.push('');
+    lines.push('【当前配方草稿（配方草稿与优化结果，必须与实际页面显示一致）】');
+    var draft = currentFormulaDraft();
+    if (!draft) {
+      lines.push('- 当前没有可用的配方草稿（可能未选择活性、浓度/pH 不交叠、组合冲突，或正在等待页面重新计算）。');
+    } else {
+      var calc = (window.S4_API && typeof window.S4_API.getLastCalc === 'function') ? window.S4_API.getLastCalc() : null;
+      var altIndex = (window.S4_API && typeof window.S4_API.getChosenAlt === 'function') ? window.S4_API.getChosenAlt() : 0;
+      lines.push('- 当前方案：' + (draft.activeNames || []).join(' + ') + ' · ' + nodeName(p.form) +
+        (altIndex > 0 ? '（备选方案 ' + altIndex + '）' : '（最佳方案）'));
+      lines.push('- 综合优化分：' + Number(draft.overall).toFixed(1) + ' / 100；目标 pH：' +
+        Number(draft.targetPH).toFixed(1) + '（pH 窗口 ' + draft.pHWindow[0].toFixed(1) + '–' + draft.pHWindow[1].toFixed(1) + '）');
+      lines.push('- 水：' + Number(draft.waterPct).toFixed(2) + '%；AHA 总量：' + Number(draft.ahaTotal).toFixed(1) + '%；协同边：' + (draft.synergyCount || 0));
+      if (draft.weights) {
+        lines.push('- 优化权重：' + (draft.weights.label || '') + '（功效 ' + Math.round(draft.weights.efficacy * 100) +
+          '%、安全 ' + Math.round(draft.weights.safety * 100) + '%、稳定 ' + Math.round(draft.weights.stability * 100) +
+          '%、简约 ' + Math.round(draft.weights.simplicity * 100) + '%）');
+      }
+      if (draft.metrics) {
+        lines.push('- 多目标评分：功效匹配 ' + Number(draft.metrics.efficacy).toFixed(1) +
+          '；安全性 ' + Number(draft.metrics.safety).toFixed(1) +
+          '；稳定性预筛 ' + Number(draft.metrics.stability).toFixed(1) +
+          '；配方简约度 ' + Number(draft.metrics.simplicity).toFixed(1));
+      }
+      lines.push('- 所选活性浓度：' + (draft.activeDetails || []).map(function (a) {
+        return a.name + ' ' + a.conc + '%';
+      }).join('；'));
+      lines.push('- 配方草稿（水余量至 100%；"适量"不参与定量）：');
+      (draft.items || []).forEach(function (it) {
+        lines.push('  - [' + it.phase + '] ' + it.name + ' | 作用=' + it.role + ' | 添加量=' + it.pctLabel +
+          (it.basis ? ' | 依据=' + it.basis : '') + (it.evidence ? ' | 图谱/证据=' + it.evidence : ''));
+      });
+      if (draft.flags && draft.flags.length) {
+        lines.push('- 稳定性预筛与工艺警告：');
+        draft.flags.forEach(function (f) {
+          lines.push('  - [' + f.level + '] ' + f.text);
+        });
+      }
+      if (calc) {
+        lines.push('- 组合与备选：可行浓度组合 ' + calc.allCount + ' 个；硬约束淘汰 ' + calc.rejected +
+          ' 个；当前为第 ' + (altIndex + 1) + ' / ' + ((calc.results && calc.results.length) || 1) + ' 个可选方案。');
+      }
+    }
+
+    lines.push('');
     lines.push('【图谱配伍规则（Compatibility 节点与适用对象）】');
     G.nodes.filter(function (n) { return n.type === 'Compatibility'; }).forEach(function (n) {
       var applies = G.rels.filter(function (r) {
@@ -368,7 +420,10 @@
     lastContext = ctx;
     var pre = $('s5-ai-context');
     if (pre) pre.textContent = SYSTEM_PROMPT + '\n\n' + ctx;
-    var sig = JSON.stringify(state.p) + '|' + selected.join(',');
+    var draft = currentFormulaDraft();
+    var sig = JSON.stringify(state.p) + '|' + selected.join(',') + '|' +
+      (draft ? [draft.activeNames.join('+'), draft.targetPH, draft.overall, draft.waterPct, draft.ahaTotal].join('|') : 'no-draft') +
+      '|' + ((window.S4_API && typeof window.S4_API.getChosenAlt === 'function') ? window.S4_API.getChosenAlt() : 0);
     if (lastSignature !== '__init__' && lastSignature !== sig) {
       answerPlaceholder();
     }

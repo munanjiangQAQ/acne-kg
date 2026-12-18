@@ -569,7 +569,13 @@
     compute: computeFormulas,
     currentState: function () { return window.__S4_STATE || null; },
     defaultSelection: defaultSelection,
-    getPool: function () { return pool.slice(); }
+    getPool: function () { return pool.slice(); },
+    getLastCalc: function () { return lastCalc; },
+    getChosenAlt: function () { return chosenAlt; },
+    getCurrentResult: function () {
+      if (!lastCalc || lastCalc.error || !lastCalc.results || !lastCalc.results.length) return null;
+      return lastCalc.results[Math.min(chosenAlt, lastCalc.results.length - 1)] || null;
+    }
   };
   if (window.__S4_STATE) updateFromState();
 })();
