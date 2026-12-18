@@ -148,9 +148,9 @@
           <button id="s5-clear-key" class="s5-btn ghost" type="button">清除 Key</button>
           <span id="s5-key-state" class="s5-key-state"></span>
         </div>
-        <p class="s5-warn">密钥仅存在当前浏览器 localStorage，并由浏览器直接请求 <code>api.deepseek.com</code>；不要使用共享电脑。模型：<b>deepseek-chat</b>。AI 被要求只依据上下文与图谱证据回答，不能替代医生诊断。</p>
+        <p class="s5-warn">密钥仅存在当前浏览器 localStorage，并由浏览器直接请求 <code>api.deepseek.com</code>；不要使用共享电脑。模型：<b>deepseek-chat</b>。AI 只依据当前配方草稿回答，不读取其他候选原料或图谱；不能替代医生诊断。</p>
         <label class="s5-question">向 AI 专家提问（可选）
-          <textarea id="s5-question" rows="2" placeholder="例如：为什么烟酰胺没有推荐？这个组合安全吗？如何安排使用顺序？"></textarea>
+          <textarea id="s5-question" rows="2" placeholder="例如：这个配方浓度是否合适？pH 有什么风险？为什么用了泛醇/甘草酸二钾？"></textarea>
         </label>
         <div class="s5-ai-actions">
           <button id="s5-ask" class="s5-btn primary" type="button">AI 专家分析</button>
@@ -158,7 +158,7 @@
           <span id="s5-ai-status" class="s5-muted"></span>
         </div>
         <details class="s5-context-box" id="s5-ctx-details">
-          <summary>查看发给 AI 的上下文（当前档案 + 图谱依据 + 命中规则）</summary>
+          <summary>查看发给 AI 的上下文（仅当前配方草稿）</summary>
           <pre id="s5-ai-context"></pre>
         </details>
         <div id="s5-ai-answer" class="s5-ai-answer"><div class="s5-muted">点击「AI 专家分析」后在此显示回答；无 Key 时请先看上方本地规则解释。</div></div>
@@ -168,12 +168,12 @@
 </section>
 
 <footer>本页为科研训练推演，不替代医生诊断；配方/原料使用前需按实际原料 COA/SDS、小试、稳定性与法规复核。</footer>
-<script src="s3_graph_data.js"></script>
-<script src="s4_app.js"></script>
-<script src="s4_params.js"></script>
-<script src="s4_optimizer.js"></script>
-<script src="expert_rules.js"></script>
-<script src="expert_engine.js"></script>
-<script src="expert_ui.js"></script>
+<script src="s3_graph_data.js?v=20261218a"></script>
+<script src="s4_app.js?v=20261218a"></script>
+<script src="s4_params.js?v=20261218a"></script>
+<script src="s4_optimizer.js?v=20261218a"></script>
+<script src="expert_rules.js?v=20261218a"></script>
+<script src="expert_engine.js?v=20261218a"></script>
+<script src="expert_ui.js?v=20261218a"></script>
 </body>
 </html>
