@@ -6277,7 +6277,7 @@
       "id": "REL-1492",
       "from_id": "COMPAT-07",
       "relation": "APPLIES_TO",
-      "to_id": "ING-052",
+      "to_id": "ING-051",
       "props": "role=配伍原料",
       "source": "增强版：配伍规则"
     },
@@ -6293,7 +6293,7 @@
       "id": "REL-1494",
       "from_id": "COMPAT-08",
       "relation": "APPLIES_TO",
-      "to_id": "ING-052",
+      "to_id": "ING-051",
       "props": "role=配伍原料",
       "source": "增强版：配伍规则"
     },
